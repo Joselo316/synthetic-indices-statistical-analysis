@@ -63,3 +63,12 @@ Python 3.11, pandas, numpy, statsmodels, arch (GARCH), scipy.
 ## Contexto
 
 Este proyecto forma parte de una transición profesional desde ingeniería de control/automatización industrial hacia roles de AI/ML, combinando experiencia en procesamiento de señales con análisis estadístico aplicado a series de tiempo financieras.
+
+## Estado actual
+
+- [x] Fase 0 — Análisis estadístico completo (Bloques A, B, C + HMM)
+- [x] Fase 1 — Backtesting walk-forward (Sharpe 4.3–5.3)
+- [x] Análisis de robustez (5 tests, 6/6 checks)
+- [x] Bot demo MT5 — SwitchX 1800 M5
+- [ ] Validación en cuenta demo (en curso)
+- [ ] Fase 2 — Live trading cuenta real
