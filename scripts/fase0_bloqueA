@@ -1,0 +1,91 @@
+import os, re
+import pandas as pd
+import numpy as np
+from statsmodels.tsa.stattools import adfuller, kpss
+from statsmodels.stats.diagnostic import acorr_ljungbox
+
+def parse_filename(filename):
+    # 'FX Vol 20H1.csv' → symbol='FX Vol', id='20', timeframe='H1'
+    name = filename.replace('.csv', '')
+    m = re.match(r'^(.+?)\s+(\d+)([A-Z]\d+[A-Z]?|[A-Z]\d+|[A-Z]+\d*)$', name)
+    if m:
+        symbol = m.group(1)
+        timeframe = m.group(3)
+    else:
+        symbol = name
+        timeframe = 'UNKNOWN'
+    return symbol, timeframe
+
+def load_synthetic_csv(filepath):
+    df = pd.read_csv(filepath, encoding='utf-16-le', header=None,
+                      names=['datetime','open','high','low','close','vol','spread'])
+    df['datetime'] = pd.to_datetime(df['datetime'], format='%Y.%m.%d %H:%M')
+    return df.set_index('datetime')[['open','high','low','close']]
+
+def runs_test(returns):
+    signs = np.sign(returns[returns != 0])
+    n = float(len(signs))
+    n_pos = float((signs > 0).sum())
+    n_neg = float((signs < 0).sum())
+    runs = float((np.diff(signs) != 0).sum() + 1)
+    exp_runs = (2*n_pos*n_neg)/n + 1
+    var_runs = (2*n_pos*n_neg*(2*n_pos*n_neg - n)) / (n**2 * (n-1))
+    z = (runs - exp_runs) / np.sqrt(var_runs)
+    return runs, exp_runs, z
+
+def variance_ratio(returns, lag):
+    n = len(returns)
+    mu = returns.mean()
+    var1 = returns.var(ddof=1)
+    returns_k = returns.rolling(lag).sum().dropna()
+    vark = returns_k.var(ddof=1) / lag
+    return vark / var1
+
+def hurst_exponent(series, max_lag=100):
+    lags = range(2, max_lag)
+    tau = [np.std(np.subtract(series[lag:], series[:-lag])) for lag in lags]
+    poly = np.polyfit(np.log(lags), np.log(tau), 1)
+    return poly[0]
+
+def analyze_symbol(filepath):
+    df = load_synthetic_csv(filepath)
+    returns = df['close'].pct_change().dropna()
+
+    results = {}
+    results['n_obs'] = len(df)
+    results['adf_pvalue'] = adfuller(df['close'])[1]
+    results['adf_returns_pvalue'] = adfuller(returns)[1]
+    runs, exp_runs, z = runs_test(returns.values)
+    results['runs_z'] = z
+    results['vr_5'] = variance_ratio(returns, 5)
+    results['vr_20'] = variance_ratio(returns, 20)
+    results['hurst'] = hurst_exponent(df['close'].values)
+    lb = acorr_ljungbox(returns**2, lags=[10,20], return_df=True)
+    results['ljungbox_sq_pvalue_10'] = lb['lb_pvalue'].iloc[0]
+    results['ljungbox_sq_pvalue_20'] = lb['lb_pvalue'].iloc[1]
+
+    return results
+
+if __name__ == "__main__":
+    data_dir = "./data"
+    rows = []
+    files = [f for f in os.listdir(data_dir) if f.endswith('.csv')]
+    print(f"Archivos encontrados: {len(files)}")
+    
+    for i, f in enumerate(files, 1):
+        print(f"[{i}/{len(files)}] Procesando: {f} ...", end=' ', flush=True)
+        try:
+            symbol, tf = parse_filename(f)
+            res = analyze_symbol(os.path.join(data_dir, f))
+            res['symbol'] = symbol
+            res['timeframe'] = tf
+            rows.append(res)
+            print("OK")
+        except Exception as e:
+            print(f"ERROR: {e}")
+
+    print(f"\nGuardando resultados...")
+    out = pd.DataFrame(rows)
+    out.to_csv('./results/fase0_bloqueA.csv', index=False)
+    print(f"Listo. {len(rows)} archivos procesados → results/fase0_bloqueA.csv")
+    print(out.to_string())

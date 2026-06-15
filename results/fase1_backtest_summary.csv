@@ -1,0 +1,5 @@
+symbol,timeframe,n_trades,win_rate,total_pnl_pts,mean_pnl_pts,max_win_pts,max_loss_pts,profit_factor,sharpe,max_drawdown_pts,avg_bars_held,trades_per_100bars,exit_tp_pct,exit_sl_pct,exit_state_pct,exit_timeout_pct
+TrendX 1800,H1,222,43.24,14578.52,65.67,8827.71,-4633.43,1.03,0.23,-56537.39,3.07,4.82,13.51,45.5,22.97,18.02
+TrendX 1800,M30,541,55.45,-7336.6,-13.56,5594.0,-3100.86,0.98,-0.11,-52741.15,1.23,5.87,0.74,27.73,71.35,0.18
+TrendX 1800,M15,1185,57.97,256.17,0.22,4478.0,-2369.93,1.0,0.0,-50304.74,1.11,6.44,1.18,23.71,75.11,0.0
+SwitchX 1800,M5,59,79.66,2123.21,35.99,503.0,-1005.29,1.25,1.43,-3402.36,1.14,0.15,0.0,20.34,79.66,0.0

@@ -1,0 +1,98 @@
+2026-06-14 21:35:06,968 | INFO | ==================================================
+2026-06-14 21:35:06,968 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:35:06,968 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:35:06,968 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:35:06,968 | INFO | ==================================================
+2026-06-14 21:35:06,975 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:35:06,975 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:35:06,976 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:35:08,744 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:35:08,749 | INFO | Barra nueva | close=97590.82 | HMM_state=3 | run=1×7 | spread=44pts | ATR=6.58
+2026-06-14 21:35:08,749 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=7 | SL=97584.68 | TP=97611.00
+2026-06-14 21:35:08,749 | ERROR | Error al abrir orden: 10027 — AutoTrading disabled by client
+2026-06-14 21:36:05,624 | INFO | ==================================================
+2026-06-14 21:36:05,625 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:36:05,625 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:36:05,625 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:36:05,625 | INFO | ==================================================
+2026-06-14 21:36:05,633 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:36:05,633 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:36:05,633 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:36:07,370 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:36:07,374 | INFO | Barra nueva | close=97591.41 | HMM_state=3 | run=1×7 | spread=44pts | ATR=6.62
+2026-06-14 21:36:07,374 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=7 | SL=97585.23 | TP=97611.72
+2026-06-14 21:36:07,374 | ERROR | Error al abrir orden: 10030 — Unsupported filling mode
+2026-06-14 21:38:24,400 | INFO | ==================================================
+2026-06-14 21:38:24,400 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:38:24,400 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:38:24,400 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:38:24,400 | INFO | ==================================================
+2026-06-14 21:38:24,407 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:38:24,407 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:38:24,407 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:38:26,181 | WARNING | Model is not converging.  Current: 17815.10418426687 is not greater than 17815.10418537712. Delta is -1.1102492862846702e-06
+2026-06-14 21:38:26,183 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:38:26,187 | INFO | Barra nueva | close=97572.56 | HMM_state=3 | run=-1×1 | spread=44pts | ATR=7.98
+2026-06-14 21:38:26,187 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=1 | SL=97580.54 | TP=97548.63
+2026-06-14 21:38:26,187 | ERROR | Error inesperado: module 'MetaTrader5' has no attribute 'mt5'
+Traceback (most recent call last):
+  File "d:\synthetic-indices-statistical-analysis\scripts\bot_switchx_demo.py", line 376, in run_bot
+    on_new_bar(df)
+    ~~~~~~~~~~^^^^
+  File "d:\synthetic-indices-statistical-analysis\scripts\bot_switchx_demo.py", line 327, in on_new_bar
+    open_trade(current_sign, entry_price, sl_price, tp_price)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\synthetic-indices-statistical-analysis\scripts\bot_switchx_demo.py", line 211, in open_trade
+    "type_filling": mt5.mt5.ORDER_FILLING_RETURN,
+                    ^^^^^^^
+AttributeError: module 'MetaTrader5' has no attribute 'mt5'
+2026-06-14 21:38:26,188 | INFO | MT5 desconectado
+2026-06-14 21:38:26,188 | INFO | Bot finalizado
+2026-06-14 21:39:10,467 | INFO | ==================================================
+2026-06-14 21:39:10,468 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:39:10,468 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:39:10,468 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:39:10,468 | INFO | ==================================================
+2026-06-14 21:39:10,475 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:39:10,475 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:39:10,475 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:39:12,176 | WARNING | Model is not converging.  Current: 17815.54919628752 is not greater than 17815.54919638863. Delta is -1.0111034498549998e-07
+2026-06-14 21:39:12,177 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:39:12,181 | INFO | Barra nueva | close=97572.10 | HMM_state=3 | run=-1×1 | spread=44pts | ATR=8.01
+2026-06-14 21:39:12,181 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=1 | SL=97580.11 | TP=97548.07
+2026-06-14 21:39:12,181 | ERROR | Error al abrir orden: 10030 — Unsupported filling mode
+2026-06-14 21:39:56,765 | INFO | ==================================================
+2026-06-14 21:39:56,765 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:39:56,765 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:39:56,766 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:39:56,766 | INFO | ==================================================
+2026-06-14 21:39:56,772 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:39:56,773 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:39:56,773 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:39:58,471 | WARNING | Model is not converging.  Current: 17816.008174390307 is not greater than 17816.008174908136. Delta is -5.178299034014344e-07
+2026-06-14 21:39:58,472 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:39:58,476 | INFO | Barra nueva | close=97571.64 | HMM_state=3 | run=-1×1 | spread=44pts | ATR=8.04
+2026-06-14 21:39:58,476 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=1 | SL=97579.68 | TP=97547.51
+2026-06-14 21:39:58,476 | ERROR | Error al abrir orden: 10030 — Unsupported filling mode
+2026-06-14 21:40:08,481 | INFO | Barra nueva | close=97571.54 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=7.84
+2026-06-14 21:42:46,854 | INFO | ==================================================
+2026-06-14 21:42:46,854 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:42:46,854 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:42:46,854 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:42:46,855 | INFO | ==================================================
+2026-06-14 21:42:46,862 | INFO | Conectado | Cuenta: 43041402 | Balance: 100000.00 USD
+2026-06-14 21:42:46,862 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:42:46,862 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:42:48,581 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:42:48,585 | INFO | Barra nueva | close=97569.94 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=7.95
+2026-06-14 21:45:08,595 | INFO | Barra nueva | close=97568.54 | HMM_state=2 | run=-1×3 | spread=44pts | ATR=7.84
+2026-06-14 21:50:01,710 | INFO | ==================================================
+2026-06-14 21:50:01,710 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:50:01,710 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:50:01,710 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:50:01,710 | INFO | ==================================================
+2026-06-14 21:50:01,718 | INFO | Conectado | Cuenta: 43041402 | Balance: 99999.96 USD
+2026-06-14 21:50:01,718 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:50:01,718 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:50:03,401 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:50:03,405 | INFO | Barra nueva | close=97565.59 | HMM_state=1 | run=-1×4 | spread=44pts | ATR=7.83
