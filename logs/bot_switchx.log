@@ -96,3 +96,117 @@ AttributeError: module 'MetaTrader5' has no attribute 'mt5'
 2026-06-14 21:50:01,718 | INFO | Cargando datos iniciales y entrenando HMM...
 2026-06-14 21:50:03,401 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
 2026-06-14 21:50:03,405 | INFO | Barra nueva | close=97565.59 | HMM_state=1 | run=-1×4 | spread=44pts | ATR=7.83
+2026-06-14 21:56:10,724 | INFO | ==================================================
+2026-06-14 21:56:10,724 | INFO | BOT INICIADO — SwitchX 1800 M5 HMM
+2026-06-14 21:56:10,724 | INFO | Params: SL=1.0×ATR | TP=3.0×ATR | estados=[3] | max_bars=3
+2026-06-14 21:56:10,724 | INFO | MODO DEMO — solo cuenta de práctica
+2026-06-14 21:56:10,724 | INFO | ==================================================
+2026-06-14 21:56:10,732 | INFO | Conectado | Cuenta: 43041402 | Balance: 99999.96 USD
+2026-06-14 21:56:10,732 | INFO | Símbolo: SwitchX 1800 | Dígitos: 2 | Spread: 44pts
+2026-06-14 21:56:10,732 | INFO | Cargando datos iniciales y entrenando HMM...
+2026-06-14 21:56:12,393 | INFO | HMM entrenado | 1979 barras | estados ordenados por volatilidad
+2026-06-14 21:56:12,397 | INFO | Barra nueva | close=97561.90 | HMM_state=2 | run=-1×5 | spread=44pts | ATR=6.43
+2026-06-14 22:00:02,415 | INFO | Barra nueva | close=97559.60 | HMM_state=2 | run=-1×6 | spread=44pts | ATR=5.15
+2026-06-14 22:05:02,436 | INFO | Barra nueva | close=97556.60 | HMM_state=2 | run=-1×7 | spread=44pts | ATR=5.15
+2026-06-14 22:10:02,453 | INFO | Barra nueva | close=97553.60 | HMM_state=2 | run=-1×8 | spread=44pts | ATR=5.15
+2026-06-14 22:15:02,479 | INFO | Barra nueva | close=97550.60 | HMM_state=2 | run=-1×9 | spread=44pts | ATR=4.03
+2026-06-14 22:20:02,507 | INFO | Barra nueva | close=97566.44 | HMM_state=2 | run=1×2 | spread=44pts | ATR=4.96
+2026-06-14 22:25:02,534 | INFO | Barra nueva | close=97569.44 | HMM_state=2 | run=1×3 | spread=44pts | ATR=4.96
+2026-06-14 22:30:02,563 | INFO | Barra nueva | close=97534.38 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=7.35
+2026-06-14 22:35:02,589 | INFO | Barra nueva | close=97531.38 | HMM_state=2 | run=-1×3 | spread=44pts | ATR=7.35
+2026-06-14 22:40:02,615 | INFO | Barra nueva | close=97557.78 | HMM_state=2 | run=1×2 | spread=44pts | ATR=9.08
+2026-06-14 22:45:02,641 | INFO | Barra nueva | close=97560.78 | HMM_state=2 | run=1×3 | spread=44pts | ATR=7.82
+2026-06-14 22:50:02,668 | INFO | Barra nueva | close=97547.97 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=8.62
+2026-06-14 22:55:02,694 | INFO | Barra nueva | close=97561.13 | HMM_state=2 | run=1×2 | spread=44pts | ATR=10.25
+2026-06-14 23:00:02,722 | INFO | Barra nueva | close=97564.13 | HMM_state=2 | run=1×3 | spread=44pts | ATR=10.25
+2026-06-14 23:05:02,750 | INFO | Barra nueva | close=97567.13 | HMM_state=2 | run=1×4 | spread=44pts | ATR=10.25
+2026-06-14 23:10:02,775 | INFO | Barra nueva | close=97570.13 | HMM_state=2 | run=1×5 | spread=44pts | ATR=10.25
+2026-06-14 23:15:02,799 | INFO | Barra nueva | close=97573.13 | HMM_state=2 | run=1×6 | spread=44pts | ATR=10.25
+2026-06-14 23:20:02,826 | INFO | Barra nueva | close=97576.13 | HMM_state=2 | run=1×7 | spread=44pts | ATR=10.25
+2026-06-14 23:25:02,855 | INFO | Barra nueva | close=97579.13 | HMM_state=2 | run=1×8 | spread=44pts | ATR=9.32
+2026-06-14 23:30:02,880 | INFO | Barra nueva | close=97582.13 | HMM_state=2 | run=1×9 | spread=44pts | ATR=9.32
+2026-06-14 23:35:02,907 | INFO | Barra nueva | close=97585.13 | HMM_state=2 | run=1×10 | spread=44pts | ATR=6.93
+2026-06-14 23:40:02,934 | INFO | Barra nueva | close=97569.33 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=7.98
+2026-06-14 23:45:02,962 | INFO | Barra nueva | close=97566.33 | HMM_state=2 | run=-1×3 | spread=44pts | ATR=6.26
+2026-06-14 23:50:02,988 | INFO | Barra nueva | close=97563.33 | HMM_state=2 | run=-1×4 | spread=44pts | ATR=6.26
+2026-06-14 23:55:03,014 | INFO | Barra nueva | close=97560.33 | HMM_state=2 | run=-1×5 | spread=44pts | ATR=5.47
+2026-06-15 00:00:03,040 | INFO | Barra nueva | close=97557.33 | HMM_state=2 | run=-1×6 | spread=44pts | ATR=3.83
+2026-06-15 00:05:03,065 | INFO | Barra nueva | close=97577.23 | HMM_state=2 | run=1×2 | spread=44pts | ATR=5.18
+2026-06-15 00:10:03,093 | INFO | Barra nueva | close=97580.23 | HMM_state=2 | run=1×3 | spread=44pts | ATR=5.18
+2026-06-15 00:15:03,119 | INFO | Barra nueva | close=97583.23 | HMM_state=3 | run=1×4 | spread=44pts | ATR=5.18
+2026-06-15 00:15:03,120 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=4 | SL=97578.49 | TP=97599.22
+2026-06-15 00:20:03,329 | INFO | Barra nueva | close=97586.24 | HMM_state=2 | run=1×5 | spread=44pts | ATR=5.18
+2026-06-15 00:20:03,330 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 00:25:03,537 | INFO | Barra nueva | close=97589.24 | HMM_state=2 | run=1×6 | spread=44pts | ATR=5.18
+2026-06-15 00:30:03,565 | INFO | Barra nueva | close=97592.24 | HMM_state=2 | run=1×7 | spread=44pts | ATR=5.18
+2026-06-15 00:35:03,594 | INFO | Barra nueva | close=97595.24 | HMM_state=2 | run=1×8 | spread=44pts | ATR=5.18
+2026-06-15 00:40:03,623 | INFO | Barra nueva | close=97598.24 | HMM_state=2 | run=1×9 | spread=44pts | ATR=5.18
+2026-06-15 00:45:03,650 | INFO | Barra nueva | close=97601.24 | HMM_state=2 | run=1×10 | spread=44pts | ATR=4.13
+2026-06-15 00:50:03,678 | INFO | Barra nueva | close=97604.24 | HMM_state=2 | run=1×11 | spread=44pts | ATR=4.13
+2026-06-15 00:55:03,707 | INFO | Barra nueva | close=97607.24 | HMM_state=2 | run=1×12 | spread=44pts | ATR=4.13
+2026-06-15 01:00:03,734 | INFO | Barra nueva | close=97610.24 | HMM_state=2 | run=1×13 | spread=44pts | ATR=4.13
+2026-06-15 01:05:03,762 | INFO | Barra nueva | close=97613.24 | HMM_state=2 | run=1×14 | spread=44pts | ATR=4.13
+2026-06-15 01:10:03,787 | INFO | Barra nueva | close=97616.24 | HMM_state=2 | run=1×15 | spread=44pts | ATR=2.78
+2026-06-15 01:15:03,815 | INFO | Barra nueva | close=97619.24 | HMM_state=3 | run=1×16 | spread=44pts | ATR=2.78
+2026-06-15 01:15:03,815 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=16 | SL=97616.90 | TP=97628.01
+2026-06-15 01:20:04,020 | INFO | Barra nueva | close=97622.24 | HMM_state=3 | run=1×17 | spread=44pts | ATR=2.78
+2026-06-15 01:20:04,020 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 01:25:04,226 | INFO | Barra nueva | close=97604.35 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=3.92
+2026-06-15 01:30:04,253 | INFO | Barra nueva | close=97601.35 | HMM_state=2 | run=-1×3 | spread=44pts | ATR=3.92
+2026-06-15 01:35:04,277 | INFO | Barra nueva | close=97598.35 | HMM_state=2 | run=-1×4 | spread=44pts | ATR=3.92
+2026-06-15 01:40:04,304 | INFO | Barra nueva | close=97595.35 | HMM_state=3 | run=-1×5 | spread=44pts | ATR=3.92
+2026-06-15 01:40:04,304 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=5 | SL=97599.27 | TP=97583.59
+2026-06-15 01:45:04,509 | INFO | Barra nueva | close=97592.34 | HMM_state=3 | run=-1×6 | spread=44pts | ATR=3.92
+2026-06-15 01:45:04,510 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 01:50:04,713 | INFO | Barra nueva | close=97603.15 | HMM_state=3 | run=1×2 | spread=44pts | ATR=4.67
+2026-06-15 01:50:04,714 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=2 | SL=97598.92 | TP=97617.60
+2026-06-15 01:55:04,918 | INFO | Barra nueva | close=97606.15 | HMM_state=3 | run=1×3 | spread=44pts | ATR=4.67
+2026-06-15 01:55:04,918 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 02:00:05,124 | INFO | Barra nueva | close=97609.15 | HMM_state=3 | run=1×4 | spread=44pts | ATR=4.67
+2026-06-15 02:00:05,124 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=4 | SL=97604.92 | TP=97623.60
+2026-06-15 02:05:05,331 | INFO | Barra nueva | close=97574.22 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=7.00
+2026-06-15 02:10:05,355 | INFO | Barra nueva | close=97586.46 | HMM_state=2 | run=1×2 | spread=44pts | ATR=7.70
+2026-06-15 02:15:05,383 | INFO | Barra nueva | close=97589.46 | HMM_state=2 | run=1×3 | spread=44pts | ATR=7.70
+2026-06-15 02:20:05,410 | INFO | Barra nueva | close=97592.46 | HMM_state=2 | run=1×4 | spread=44pts | ATR=7.70
+2026-06-15 02:25:05,437 | INFO | Barra nueva | close=97595.46 | HMM_state=2 | run=1×5 | spread=44pts | ATR=7.70
+2026-06-15 02:30:05,466 | INFO | Barra nueva | close=97598.46 | HMM_state=2 | run=1×6 | spread=44pts | ATR=6.56
+2026-06-15 02:35:05,486 | INFO | Barra nueva | close=97601.47 | HMM_state=2 | run=1×7 | spread=44pts | ATR=6.56
+2026-06-15 02:40:05,503 | INFO | Barra nueva | close=97604.47 | HMM_state=2 | run=1×8 | spread=44pts | ATR=6.56
+2026-06-15 02:45:05,525 | INFO | Barra nueva | close=97607.47 | HMM_state=2 | run=1×9 | spread=44pts | ATR=6.56
+2026-06-15 02:50:05,548 | INFO | Barra nueva | close=97610.47 | HMM_state=2 | run=1×10 | spread=44pts | ATR=6.56
+2026-06-15 02:55:05,577 | INFO | Barra nueva | close=97613.47 | HMM_state=2 | run=1×11 | spread=44pts | ATR=5.81
+2026-06-15 03:00:05,606 | INFO | Barra nueva | close=97616.47 | HMM_state=2 | run=1×12 | spread=44pts | ATR=5.81
+2026-06-15 03:05:05,634 | INFO | Barra nueva | close=97615.17 | HMM_state=2 | run=1×1 | spread=44pts | ATR=6.83
+2026-06-15 03:10:05,663 | INFO | Barra nueva | close=97618.17 | HMM_state=2 | run=1×2 | spread=44pts | ATR=4.50
+2026-06-15 03:15:05,691 | INFO | Barra nueva | close=97621.17 | HMM_state=2 | run=1×3 | spread=44pts | ATR=3.80
+2026-06-15 03:20:05,719 | INFO | Barra nueva | close=97624.17 | HMM_state=2 | run=1×4 | spread=44pts | ATR=3.80
+2026-06-15 03:25:05,747 | INFO | Barra nueva | close=97627.17 | HMM_state=2 | run=1×5 | spread=44pts | ATR=3.80
+2026-06-15 03:30:05,773 | INFO | Barra nueva | close=97630.17 | HMM_state=2 | run=1×6 | spread=44pts | ATR=3.80
+2026-06-15 03:35:05,799 | INFO | Barra nueva | close=97633.17 | HMM_state=2 | run=1×7 | spread=44pts | ATR=3.80
+2026-06-15 03:40:05,826 | INFO | Barra nueva | close=97636.17 | HMM_state=2 | run=1×8 | spread=44pts | ATR=3.80
+2026-06-15 03:45:05,853 | INFO | Barra nueva | close=97639.17 | HMM_state=2 | run=1×9 | spread=44pts | ATR=3.80
+2026-06-15 03:50:05,879 | INFO | Barra nueva | close=97642.17 | HMM_state=3 | run=1×10 | spread=44pts | ATR=3.80
+2026-06-15 03:50:05,879 | INFO | SEÑAL | dir=LONG | estado=HIGH | run=10 | SL=97638.81 | TP=97654.01
+2026-06-15 03:55:06,083 | INFO | Barra nueva | close=97621.81 | HMM_state=3 | run=-1×2 | spread=44pts | ATR=5.07
+2026-06-15 03:55:06,084 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=2 | SL=97626.88 | TP=97606.59
+2026-06-15 04:00:06,287 | INFO | Barra nueva | close=97618.81 | HMM_state=3 | run=-1×3 | spread=44pts | ATR=5.07
+2026-06-15 04:00:06,287 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 04:05:06,491 | INFO | Barra nueva | close=97615.81 | HMM_state=3 | run=-1×4 | spread=44pts | ATR=5.07
+2026-06-15 04:05:06,491 | INFO | SEÑAL | dir=SHORT | estado=HIGH | run=4 | SL=97620.88 | TP=97600.59
+2026-06-15 04:10:06,690 | INFO | Barra nueva | close=97612.80 | HMM_state=3 | run=-1×5 | spread=44pts | ATR=4.05
+2026-06-15 04:10:06,690 | INFO | Timeout (8 barras) — cerrando
+2026-06-15 04:15:06,895 | INFO | Barra nueva | close=97628.83 | HMM_state=2 | run=1×2 | spread=44pts | ATR=5.14
+2026-06-15 04:20:06,926 | INFO | Barra nueva | close=97631.83 | HMM_state=2 | run=1×3 | spread=44pts | ATR=5.14
+2026-06-15 04:25:06,954 | INFO | Barra nueva | close=97623.83 | HMM_state=2 | run=-1×2 | spread=44pts | ATR=5.64
+2026-06-15 04:30:06,983 | INFO | Barra nueva | close=97620.83 | HMM_state=2 | run=-1×3 | spread=44pts | ATR=5.64
+2026-06-15 04:35:07,011 | INFO | Barra nueva | close=97617.83 | HMM_state=2 | run=-1×4 | spread=44pts | ATR=5.64
+2026-06-15 04:40:07,040 | INFO | Barra nueva | close=97614.83 | HMM_state=2 | run=-1×5 | spread=44pts | ATR=5.64
+2026-06-15 04:45:07,068 | INFO | Barra nueva | close=97611.83 | HMM_state=2 | run=-1×6 | spread=44pts | ATR=5.64
+2026-06-15 04:50:07,095 | INFO | Barra nueva | close=97608.83 | HMM_state=2 | run=-1×7 | spread=44pts | ATR=5.64
+2026-06-15 04:55:07,124 | INFO | Barra nueva | close=97624.54 | HMM_state=2 | run=1×2 | spread=44pts | ATR=6.55
+2026-06-15 05:00:07,153 | INFO | Barra nueva | close=97627.54 | HMM_state=2 | run=1×3 | spread=44pts | ATR=5.28
+2026-06-15 05:05:07,179 | INFO | Barra nueva | close=97630.54 | HMM_state=2 | run=1×4 | spread=44pts | ATR=5.28
+2026-06-15 05:10:07,208 | INFO | Barra nueva | close=97633.54 | HMM_state=2 | run=1×5 | spread=44pts | ATR=5.28
+2026-06-15 05:15:07,235 | INFO | Barra nueva | close=97636.54 | HMM_state=2 | run=1×6 | spread=44pts | ATR=5.28
+2026-06-15 05:20:07,260 | INFO | Barra nueva | close=97639.54 | HMM_state=2 | run=1×7 | spread=44pts | ATR=4.20
+2026-06-15 05:25:07,280 | INFO | Barra nueva | close=97642.54 | HMM_state=2 | run=1×8 | spread=44pts | ATR=4.20
