@@ -47,7 +47,7 @@ MIN_HOLD_MIN    = 15     # no cerrar antes de 15 minutos
 MAX_HOLD_MIN    = 30     # cierre forzado máximo (ampliado de 25 a 30)
 ENTRY_STATES    = [3]    # solo estado HIGH
 MIN_RUN         = 1
-SL_EMERGENCY    = 5000   # SL emergencia en puntos
+SL_EMERGENCY    = 1500   # SL emergencia en puntos (reducido: max -1.50 USD)
 SPIKE_MULT      = 5.0
 
 # piso de ganancia — nuevo en v7
@@ -284,8 +284,62 @@ def save_trade(row):
     header = not os.path.exists(path)
     df.to_csv(path, mode='a', header=header, index=False)
 
+
+# ── sincronización de cierres MT5 ────────────────────────────────────────────
+def sync_closed_positions():
+    """
+    Cada barra revisa el historial de MT5 y registra cierres no capturados:
+    SL automático, TP, cierre manual desde la plataforma.
+    """
+    from datetime import timedelta
+    try:
+        date_from = datetime.utcnow() - timedelta(days=7)
+        date_to   = datetime.utcnow()
+        deals = mt5.history_deals_get(date_from, date_to)
+        if deals is None or len(deals) == 0:
+            return
+
+        # tickets ya registrados como CLOSE en el log
+        path = 'results/live/trade_log_v7.csv'
+        closed_tickets = set()
+        if os.path.exists(path):
+            existing = pd.read_csv(path)
+            cl = existing[existing['action'] == 'CLOSE']['ticket'].dropna()
+            closed_tickets = set(cl.astype(int).tolist())
+
+        for deal in deals:
+            if deal.magic != MAGIC:
+                continue
+            if deal.entry != 1:   # entry=1 = cierre de posicion
+                continue
+            ticket = int(deal.position_id)
+            if ticket in closed_tickets:
+                continue
+
+            # cierre no registrado detectado
+            reason_map = {3: 'sl_mt5', 4: 'tp_mt5'}
+            reason = reason_map.get(deal.reason, 'manual_mt5')
+            close_dt = datetime.utcfromtimestamp(deal.time).isoformat()
+
+            log.warning(f"[SYNC] Cierre no registrado | ticket={ticket} | "
+                        f"PnL={deal.profit:.2f} | razon={reason}")
+            save_trade({
+                'time':       close_dt,
+                'action':     'CLOSE',
+                'reason':     reason,
+                'pnl':        deal.profit,
+                'max_profit': bot.max_profit.get(ticket, 0),
+                'ticket':     ticket,
+            })
+            # limpiar max_profit si existe
+            bot.max_profit.pop(ticket, None)
+
+    except Exception as e:
+        log.debug(f"[SYNC] Error: {e}")
+
 # ── lógica principal ──────────────────────────────────────────────────────────
 def on_new_bar(df):
+    sync_closed_positions()   # registrar cierres de MT5 no capturados
     all_pos   = mt5.positions_get(symbol=SYMBOL) or []
     bot_count = len([p for p in all_pos if p.magic == MAGIC])
     spread    = get_spread_pts()

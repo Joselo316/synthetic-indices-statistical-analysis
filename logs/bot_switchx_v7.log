@@ -9,3 +9,23 @@
 2026-07-02 05:56:18,567 | INFO | Simbolo OK | digits=2 | spread=44pts
 2026-07-02 05:56:18,567 | INFO | Limpieza: sin posiciones abiertas
 2026-07-02 05:56:18,567 | INFO | Entrenando HMM...
+2026-07-02 05:56:20,276 | WARNING | Model is not converging.  Current: 17935.56187048575 is not greater than 17935.56187054235. Delta is -5.659967428073287e-08
+2026-07-02 05:56:20,277 | INFO | HMM entrenado | 1979 barras
+2026-07-02 05:56:20,278 | INFO | Bot activo - esperando barra M5...
+2026-07-02 05:56:20,279 | INFO | --- Barra | close=98247.02 | pos=0 | spread=44pts
+2026-07-02 05:56:20,282 | INFO | HMM=2 | run=1x14 | spike=False
+2026-07-02 05:56:20,282 | INFO | Estado 2 no es HIGH - sin entrada
+2026-07-02 06:00:10,294 | INFO | --- Barra | close=98249.32 | pos=0 | spread=44pts
+2026-07-02 06:00:10,296 | INFO | HMM=2 | run=1x15 | spike=False
+2026-07-02 06:00:10,297 | INFO | Estado 2 no es HIGH - sin entrada
+2026-07-02 06:05:10,311 | INFO | --- Barra | close=98252.32 | pos=0 | spread=44pts
+2026-07-02 06:05:10,315 | INFO | HMM=2 | run=1x16 | spike=False
+2026-07-02 06:05:10,315 | INFO | Estado 2 no es HIGH - sin entrada
+2026-07-02 06:10:10,329 | INFO | --- Barra | close=98255.32 | pos=0 | spread=44pts
+2026-07-02 06:10:10,333 | INFO | HMM=2 | run=1x17 | spike=False
+2026-07-02 06:10:10,333 | INFO | Estado 2 no es HIGH - sin entrada
+2026-07-02 06:15:10,345 | INFO | --- Barra | close=98234.52 | pos=0 | spread=44pts
+2026-07-02 06:15:10,348 | INFO | HMM=2 | run=-1x2 | spike=False
+2026-07-02 06:15:10,348 | INFO | Estado 2 no es HIGH - sin entrada
+2026-07-02 06:18:35,285 | INFO | Bot detenido (Ctrl+C)
+2026-07-02 06:18:35,286 | INFO | Bot finalizado
