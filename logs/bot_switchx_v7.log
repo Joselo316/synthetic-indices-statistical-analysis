@@ -1,0 +1,11 @@
+2026-07-02 05:56:18,558 | INFO | =======================================================
+2026-07-02 05:56:18,558 | INFO | BOT SwitchX 1800 M5 HMM v7 - TIMER + PISO GANANCIA
+2026-07-02 05:56:18,558 | INFO | MAGIC=202607 | hold=15-30 min
+2026-07-02 05:56:18,558 | INFO | Piso ganancia: activar a $2.0 | cerrar minimo $0.3
+2026-07-02 05:56:18,558 | INFO | SL_emergencia=5000pts | estados=[3]
+2026-07-02 05:56:18,559 | INFO | v6 referencia: PF=3.67 | WR=59% | PnL=+50 USD/22 trades
+2026-07-02 05:56:18,559 | INFO | =======================================================
+2026-07-02 05:56:18,567 | INFO | Conectado | Cuenta=43041402 | Balance=99965.23 USD
+2026-07-02 05:56:18,567 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-07-02 05:56:18,567 | INFO | Limpieza: sin posiciones abiertas
+2026-07-02 05:56:18,567 | INFO | Entrenando HMM...

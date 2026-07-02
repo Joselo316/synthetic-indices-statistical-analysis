@@ -210,3 +210,439 @@ AttributeError: module 'MetaTrader5' has no attribute 'mt5'
 2026-06-15 05:15:07,235 | INFO | Barra nueva | close=97636.54 | HMM_state=2 | run=1×6 | spread=44pts | ATR=5.28
 2026-06-15 05:20:07,260 | INFO | Barra nueva | close=97639.54 | HMM_state=2 | run=1×7 | spread=44pts | ATR=4.20
 2026-06-15 05:25:07,280 | INFO | Barra nueva | close=97642.54 | HMM_state=2 | run=1×8 | spread=44pts | ATR=4.20
+2026-06-15 05:26:51,720 | INFO | ==================================================
+2026-06-15 05:26:51,720 | INFO | BOT SwitchX 1800 M5 HMM v2 - DEMO
+2026-06-15 05:26:51,720 | INFO | SL=1.0xATR | TP=3.0xATR | estados=[3] | max_bars=3
+2026-06-15 05:26:51,720 | INFO | ==================================================
+2026-06-15 05:26:51,727 | INFO | Conectado | Cuenta: 43041402 | Balance: 99996.38 USD
+2026-06-15 05:26:51,727 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-06-15 05:26:53,353 | INFO | HMM entrenado | 1979 barras
+2026-06-15 05:26:53,357 | INFO | Barra | close=97643.60 | HMM=1 | run=1x8 | spread=44pts | ATR=4.2714
+2026-06-15 05:26:53,357 | INFO | Estado 1 no es HIGH - sin entrada
+2026-06-15 05:30:03,371 | INFO | Barra | close=97645.50 | HMM=3 | run=1x9 | spread=44pts | ATR=3.6893
+2026-06-15 05:30:03,371 | INFO | SENAL LONG | ATR=3.6893 | SL_dist=3.6893 | TP_dist=11.0679 | SL=97642.25 | TP=97657.01
+2026-06-15 05:30:03,547 | INFO | [OPEN] LONG | precio=97645.94 | SL=97642.25 | TP=97657.01 | ticket=399279312
+2026-06-15 05:35:03,572 | INFO | Barra | close=97648.50 | HMM=3 | run=1x10 | spread=44pts | ATR=3.6893
+2026-06-15 05:35:03,572 | INFO | Posicion abierta | ticket=399279312 | bars=12 | PnL=0.26
+2026-06-15 05:35:03,572 | INFO | Timeout 12 barras - cerrando
+2026-06-15 05:35:03,748 | INFO | [CLOSE] razon=timeout | PnL=0.26 USD | ticket=399279312
+2026-06-15 05:37:34,548 | INFO | ==================================================
+2026-06-15 05:37:34,548 | INFO | BOT SwitchX 1800 M5 HMM v2 - DEMO
+2026-06-15 05:37:34,548 | INFO | SL=1.0xATR | TP=3.0xATR | estados=[3] | max_bars=10
+2026-06-15 05:37:34,548 | INFO | ==================================================
+2026-06-15 05:37:34,555 | INFO | Conectado | Cuenta: 43041402 | Balance: 99996.64 USD
+2026-06-15 05:37:34,555 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-06-15 05:37:36,095 | WARNING | Model is not converging.  Current: 18015.963890321193 is not greater than 18015.963891670555. Delta is -1.3493627193383873e-06
+2026-06-15 05:37:36,096 | INFO | HMM entrenado | 1979 barras
+2026-06-15 05:37:36,099 | INFO | Barra | close=97650.03 | HMM=3 | run=1x10 | spread=44pts | ATR=3.7986
+2026-06-15 05:37:36,099 | INFO | SENAL LONG | ATR=3.7986 | SL_dist=3.7986 | TP_dist=11.3957 | SL=97646.67 | TP=97661.87
+2026-06-15 05:37:36,275 | INFO | [OPEN] LONG | precio=97650.47 | SL=97646.67 | TP=97661.87 | ticket=399285373
+2026-06-15 05:40:06,291 | INFO | Barra | close=97651.53 | HMM=3 | run=1x11 | spread=44pts | ATR=3.6914
+2026-06-15 05:40:06,291 | INFO | Posicion abierta | ticket=399285373 | bars=-35 | PnL=0.11
+2026-06-15 05:45:06,316 | INFO | Barra | close=97654.53 | HMM=3 | run=1x12 | spread=44pts | ATR=3.6914
+2026-06-15 05:45:06,316 | INFO | Posicion abierta | ticket=399285373 | bars=-34 | PnL=0.41
+2026-06-15 05:50:06,343 | INFO | Barra | close=97657.53 | HMM=3 | run=1x13 | spread=44pts | ATR=3.6914
+2026-06-15 05:50:06,343 | INFO | Posicion abierta | ticket=399285373 | bars=-33 | PnL=0.71
+2026-06-15 05:55:06,367 | INFO | Barra | close=97660.53 | HMM=3 | run=1x14 | spread=44pts | ATR=3.6914
+2026-06-15 05:55:06,367 | INFO | Posicion abierta | ticket=399285373 | bars=-32 | PnL=1.01
+2026-06-15 06:00:06,390 | INFO | Barra | close=97663.53 | HMM=3 | run=1x15 | spread=44pts | ATR=2.7793
+2026-06-15 06:00:06,390 | INFO | SENAL LONG | ATR=2.7793 | SL_dist=2.7793 | TP_dist=8.3379 | SL=97661.19 | TP=97672.31
+2026-06-15 06:00:06,566 | INFO | [OPEN] LONG | precio=97663.97 | SL=97661.19 | TP=97672.31 | ticket=399302225
+2026-06-15 06:05:06,594 | INFO | Barra | close=97666.53 | HMM=3 | run=1x16 | spread=44pts | ATR=2.7793
+2026-06-15 06:05:06,594 | INFO | Posicion abierta | ticket=399302225 | bars=-34 | PnL=0.26
+2026-06-15 06:10:06,621 | INFO | Barra | close=97656.34 | HMM=3 | run=-1x2 | spread=44pts | ATR=3.4000
+2026-06-15 06:10:06,621 | INFO | SENAL SHORT | ATR=3.4000 | SL_dist=3.4000 | TP_dist=10.2000 | SL=97659.74 | TP=97646.14
+2026-06-15 06:10:06,796 | INFO | [OPEN] SHORT | precio=97656.34 | SL=97659.74 | TP=97646.14 | ticket=399310178
+2026-06-15 06:15:06,824 | INFO | Barra | close=97653.34 | HMM=3 | run=-1x3 | spread=44pts | ATR=3.4000
+2026-06-15 06:15:06,825 | INFO | Posicion abierta | ticket=399310178 | bars=-34 | PnL=0.26
+2026-06-15 06:20:06,849 | INFO | Barra | close=97667.77 | HMM=3 | run=1x2 | spread=44pts | ATR=4.3479
+2026-06-15 06:20:06,849 | INFO | SENAL LONG | ATR=4.3479 | SL_dist=4.3479 | TP_dist=13.0436 | SL=97663.86 | TP=97681.25
+2026-06-15 06:20:07,026 | INFO | [OPEN] LONG | precio=97668.21 | SL=97663.86 | TP=97681.25 | ticket=399317056
+2026-06-15 06:25:07,052 | INFO | Barra | close=97670.78 | HMM=3 | run=1x3 | spread=44pts | ATR=4.3486
+2026-06-15 06:25:07,052 | INFO | Posicion abierta | ticket=399317056 | bars=-34 | PnL=0.26
+2026-06-15 06:30:07,077 | INFO | Barra | close=97673.78 | HMM=3 | run=1x4 | spread=44pts | ATR=4.3486
+2026-06-15 06:30:07,078 | INFO | Posicion abierta | ticket=399317056 | bars=-33 | PnL=0.56
+2026-06-15 06:35:07,102 | INFO | Barra | close=97676.78 | HMM=3 | run=1x5 | spread=44pts | ATR=4.3486
+2026-06-15 06:35:07,102 | INFO | Posicion abierta | ticket=399317056 | bars=-32 | PnL=0.86
+2026-06-15 06:40:07,131 | INFO | Barra | close=97679.78 | HMM=3 | run=1x6 | spread=44pts | ATR=4.3486
+2026-06-15 06:40:07,131 | INFO | Posicion abierta | ticket=399317056 | bars=-31 | PnL=1.16
+2026-06-15 06:45:07,159 | INFO | Barra | close=97682.78 | HMM=3 | run=1x7 | spread=44pts | ATR=4.3486
+2026-06-15 06:45:07,160 | INFO | SENAL LONG | ATR=4.3486 | SL_dist=4.3486 | TP_dist=13.0457 | SL=97678.87 | TP=97696.27
+2026-06-15 06:45:07,336 | INFO | [OPEN] LONG | precio=97683.22 | SL=97678.87 | TP=97696.27 | ticket=399334665
+2026-06-15 06:50:07,362 | INFO | Barra | close=97685.78 | HMM=3 | run=1x8 | spread=44pts | ATR=4.3486
+2026-06-15 06:50:07,362 | INFO | Posicion abierta | ticket=399334665 | bars=-34 | PnL=0.26
+2026-06-15 06:55:07,393 | INFO | Barra | close=97688.78 | HMM=3 | run=1x9 | spread=44pts | ATR=4.3486
+2026-06-15 06:55:07,394 | INFO | Posicion abierta | ticket=399334665 | bars=-33 | PnL=0.56
+2026-06-15 07:00:07,422 | INFO | Barra | close=97691.78 | HMM=3 | run=1x10 | spread=44pts | ATR=4.3486
+2026-06-15 07:00:07,422 | INFO | Posicion abierta | ticket=399334665 | bars=-32 | PnL=0.86
+2026-06-15 07:05:07,453 | INFO | Barra | close=97694.78 | HMM=3 | run=1x11 | spread=44pts | ATR=4.3486
+2026-06-15 07:05:07,453 | INFO | Posicion abierta | ticket=399334665 | bars=-31 | PnL=1.16
+2026-06-15 07:10:07,483 | INFO | Barra | close=97697.78 | HMM=3 | run=1x12 | spread=44pts | ATR=4.3486
+2026-06-15 07:10:07,484 | INFO | SENAL LONG | ATR=4.3486 | SL_dist=4.3486 | TP_dist=13.0457 | SL=97693.87 | TP=97711.27
+2026-06-15 07:10:07,660 | INFO | [OPEN] LONG | precio=97698.22 | SL=97693.87 | TP=97711.27 | ticket=399353643
+2026-06-15 07:15:07,690 | INFO | Barra | close=97700.78 | HMM=3 | run=1x13 | spread=44pts | ATR=3.7279
+2026-06-15 07:15:07,690 | INFO | Posicion abierta | ticket=399353643 | bars=-34 | PnL=0.26
+2026-06-15 07:20:07,719 | INFO | Barra | close=97703.78 | HMM=3 | run=1x14 | spread=44pts | ATR=3.7279
+2026-06-15 07:20:07,720 | INFO | Posicion abierta | ticket=399353643 | bars=-33 | PnL=0.56
+2026-06-15 07:25:07,747 | INFO | Barra | close=97706.78 | HMM=3 | run=1x15 | spread=44pts | ATR=2.7800
+2026-06-15 07:25:07,748 | INFO | Posicion abierta | ticket=399353643 | bars=-32 | PnL=0.86
+2026-06-15 07:30:07,777 | INFO | Barra | close=97709.78 | HMM=3 | run=1x16 | spread=44pts | ATR=2.7800
+2026-06-15 07:30:07,778 | INFO | Posicion abierta | ticket=399353643 | bars=-31 | PnL=1.16
+2026-06-15 07:35:07,806 | INFO | Barra | close=97712.78 | HMM=3 | run=1x17 | spread=44pts | ATR=2.7800
+2026-06-15 07:35:07,806 | INFO | SENAL LONG | ATR=2.7800 | SL_dist=2.7800 | TP_dist=8.3400 | SL=97710.44 | TP=97721.56
+2026-06-15 07:35:07,982 | INFO | [OPEN] LONG | precio=97713.22 | SL=97710.44 | TP=97721.56 | ticket=399374725
+2026-06-15 07:40:08,010 | INFO | Barra | close=97715.78 | HMM=3 | run=1x18 | spread=44pts | ATR=2.7800
+2026-06-15 07:40:08,010 | INFO | Posicion abierta | ticket=399374725 | bars=-34 | PnL=0.26
+2026-06-15 07:45:08,031 | INFO | Barra | close=97718.79 | HMM=3 | run=1x19 | spread=44pts | ATR=2.7807
+2026-06-15 07:45:08,031 | INFO | Posicion abierta | ticket=399374725 | bars=-33 | PnL=0.56
+2026-06-15 07:50:08,049 | INFO | Barra | close=97721.79 | HMM=3 | run=1x20 | spread=44pts | ATR=2.7807
+2026-06-15 07:50:08,049 | INFO | SENAL LONG | ATR=2.7807 | SL_dist=2.7807 | TP_dist=8.3421 | SL=97719.45 | TP=97730.57
+2026-06-15 07:50:08,225 | INFO | [OPEN] LONG | precio=97722.23 | SL=97719.45 | TP=97730.57 | ticket=399387337
+2026-06-15 07:55:08,255 | INFO | Barra | close=97710.79 | HMM=3 | run=-1x2 | spread=44pts | ATR=3.4700
+2026-06-15 07:55:08,255 | INFO | SENAL SHORT | ATR=3.4700 | SL_dist=3.4700 | TP_dist=10.4100 | SL=97714.26 | TP=97700.38
+2026-06-15 07:55:08,432 | INFO | [OPEN] SHORT | precio=97710.79 | SL=97714.26 | TP=97700.38 | ticket=399390841
+2026-06-15 08:00:08,460 | INFO | Barra | close=97707.79 | HMM=3 | run=-1x3 | spread=44pts | ATR=3.4700
+2026-06-15 08:00:08,460 | INFO | Posicion abierta | ticket=399390841 | bars=-34 | PnL=0.26
+2026-06-15 08:05:08,488 | INFO | Barra | close=97704.79 | HMM=3 | run=-1x4 | spread=44pts | ATR=3.4700
+2026-06-15 08:05:08,488 | INFO | Posicion abierta | ticket=399390841 | bars=-33 | PnL=0.56
+2026-06-15 08:10:08,515 | INFO | Barra | close=97701.79 | HMM=3 | run=-1x5 | spread=44pts | ATR=3.4700
+2026-06-15 08:10:08,516 | INFO | Posicion abierta | ticket=399390841 | bars=-32 | PnL=0.86
+2026-06-15 08:15:08,544 | INFO | Barra | close=97698.79 | HMM=3 | run=-1x6 | spread=44pts | ATR=3.4700
+2026-06-15 08:15:08,545 | INFO | SENAL SHORT | ATR=3.4700 | SL_dist=3.4700 | TP_dist=10.4100 | SL=97702.26 | TP=97688.38
+2026-06-15 08:15:08,721 | INFO | [OPEN] SHORT | precio=97698.79 | SL=97702.26 | TP=97688.38 | ticket=399405908
+2026-06-15 08:20:08,750 | INFO | Barra | close=97695.79 | HMM=3 | run=-1x7 | spread=44pts | ATR=3.4700
+2026-06-15 08:20:08,751 | INFO | Posicion abierta | ticket=399405908 | bars=-34 | PnL=0.26
+2026-06-15 08:25:08,776 | INFO | Barra | close=97692.79 | HMM=3 | run=-1x8 | spread=44pts | ATR=3.4700
+2026-06-15 08:25:08,777 | INFO | Posicion abierta | ticket=399405908 | bars=-33 | PnL=0.56
+2026-06-15 08:30:08,802 | INFO | Barra | close=97689.79 | HMM=3 | run=-1x9 | spread=44pts | ATR=3.4700
+2026-06-15 08:30:08,803 | INFO | Posicion abierta | ticket=399405908 | bars=-32 | PnL=0.86
+2026-06-15 08:35:08,832 | INFO | Barra | close=97686.79 | HMM=3 | run=-1x10 | spread=44pts | ATR=3.4700
+2026-06-15 08:35:08,832 | INFO | SENAL SHORT | ATR=3.4700 | SL_dist=3.4700 | TP_dist=10.4100 | SL=97690.26 | TP=97676.38
+2026-06-15 08:35:09,009 | INFO | [OPEN] SHORT | precio=97686.79 | SL=97690.26 | TP=97676.38 | ticket=399423905
+2026-06-15 08:40:09,038 | INFO | Barra | close=97683.79 | HMM=3 | run=-1x11 | spread=44pts | ATR=3.4700
+2026-06-15 08:40:09,038 | INFO | Posicion abierta | ticket=399423905 | bars=-34 | PnL=0.26
+2026-06-15 08:45:09,066 | INFO | Barra | close=97680.79 | HMM=3 | run=-1x12 | spread=44pts | ATR=3.4700
+2026-06-15 08:45:09,066 | INFO | Posicion abierta | ticket=399423905 | bars=-33 | PnL=0.56
+2026-06-15 08:50:09,093 | INFO | Barra | close=97677.79 | HMM=3 | run=-1x13 | spread=44pts | ATR=3.4700
+2026-06-15 08:50:09,093 | INFO | Posicion abierta | ticket=399423905 | bars=-32 | PnL=0.86
+2026-06-15 08:55:09,122 | INFO | Barra | close=97674.79 | HMM=3 | run=-1x14 | spread=44pts | ATR=3.4700
+2026-06-15 08:55:09,122 | INFO | SENAL SHORT | ATR=3.4700 | SL_dist=3.4700 | TP_dist=10.4100 | SL=97678.26 | TP=97664.38
+2026-06-15 08:55:09,299 | INFO | [OPEN] SHORT | precio=97674.79 | SL=97678.26 | TP=97664.38 | ticket=399443001
+2026-06-15 09:00:09,329 | INFO | Barra | close=97671.78 | HMM=3 | run=-1x15 | spread=44pts | ATR=2.7814
+2026-06-15 09:00:09,329 | INFO | Posicion abierta | ticket=399443001 | bars=-34 | PnL=0.26
+2026-06-15 09:05:09,357 | INFO | Barra | close=97668.78 | HMM=3 | run=-1x16 | spread=44pts | ATR=2.7814
+2026-06-15 09:05:09,357 | INFO | Posicion abierta | ticket=399443001 | bars=-33 | PnL=0.56
+2026-06-15 09:10:09,385 | INFO | Barra | close=97665.78 | HMM=3 | run=-1x17 | spread=44pts | ATR=2.7814
+2026-06-15 09:10:09,385 | INFO | Posicion abierta | ticket=399443001 | bars=-32 | PnL=0.86
+2026-06-15 09:15:09,413 | INFO | Barra | close=97662.78 | HMM=3 | run=-1x18 | spread=44pts | ATR=2.7814
+2026-06-15 09:15:09,413 | INFO | SENAL SHORT | ATR=2.7814 | SL_dist=2.7814 | TP_dist=8.3443 | SL=97665.56 | TP=97654.44
+2026-06-15 09:15:09,590 | INFO | [OPEN] SHORT | precio=97662.78 | SL=97665.56 | TP=97654.44 | ticket=399457726
+2026-06-15 09:20:09,619 | INFO | Barra | close=97659.78 | HMM=3 | run=-1x19 | spread=44pts | ATR=2.7814
+2026-06-15 09:20:09,620 | INFO | Posicion abierta | ticket=399457726 | bars=-34 | PnL=0.26
+2026-06-15 09:25:09,649 | INFO | Barra | close=97652.72 | HMM=3 | run=-1x20 | spread=44pts | ATR=3.8793
+2026-06-15 09:25:09,649 | INFO | SENAL SHORT | ATR=3.8793 | SL_dist=3.8793 | TP_dist=11.6379 | SL=97656.60 | TP=97641.08
+2026-06-15 09:25:09,825 | INFO | [OPEN] SHORT | precio=97652.72 | SL=97656.60 | TP=97641.08 | ticket=399466173
+2026-06-15 09:30:09,852 | INFO | Barra | close=97649.72 | HMM=3 | run=-1x21 | spread=44pts | ATR=3.8793
+2026-06-15 09:30:09,852 | INFO | Posicion abierta | ticket=399466173 | bars=-34 | PnL=0.26
+2026-06-15 09:35:09,880 | INFO | Barra | close=97645.92 | HMM=3 | run=-1x22 | spread=44pts | ATR=5.6500
+2026-06-15 09:35:09,881 | INFO | SENAL SHORT | ATR=5.6500 | SL_dist=5.6500 | TP_dist=16.9500 | SL=97651.57 | TP=97628.97
+2026-06-15 09:35:10,057 | INFO | [OPEN] SHORT | precio=97645.92 | SL=97651.57 | TP=97628.97 | ticket=399473873
+2026-06-15 09:40:10,085 | INFO | Barra | close=97642.92 | HMM=3 | run=-1x23 | spread=44pts | ATR=5.6500
+2026-06-15 09:40:10,086 | INFO | Posicion abierta | ticket=399473873 | bars=-34 | PnL=0.26
+2026-06-15 09:45:10,113 | INFO | Barra | close=97639.92 | HMM=3 | run=-1x24 | spread=44pts | ATR=5.6500
+2026-06-15 09:45:10,113 | INFO | Posicion abierta | ticket=399473873 | bars=-33 | PnL=0.56
+2026-06-15 09:50:10,141 | INFO | Barra | close=97636.92 | HMM=3 | run=-1x25 | spread=44pts | ATR=5.6500
+2026-06-15 09:50:10,141 | INFO | Posicion abierta | ticket=399473873 | bars=-32 | PnL=0.86
+2026-06-15 09:55:10,167 | INFO | Barra | close=97633.92 | HMM=3 | run=-1x26 | spread=44pts | ATR=5.6500
+2026-06-15 09:55:10,167 | INFO | Posicion abierta | ticket=399473873 | bars=-31 | PnL=1.16
+2026-06-15 10:00:10,194 | INFO | Barra | close=97630.92 | HMM=3 | run=-1x27 | spread=44pts | ATR=5.6500
+2026-06-15 10:00:10,195 | INFO | Posicion abierta | ticket=399473873 | bars=-30 | PnL=1.46
+2026-06-15 10:05:10,222 | INFO | Barra | close=97627.92 | HMM=3 | run=-1x28 | spread=44pts | ATR=5.6500
+2026-06-15 10:05:10,222 | INFO | SENAL SHORT | ATR=5.6500 | SL_dist=5.6500 | TP_dist=16.9500 | SL=97633.57 | TP=97610.97
+2026-06-15 10:05:10,399 | INFO | [OPEN] SHORT | precio=97627.92 | SL=97633.57 | TP=97610.97 | ticket=399500464
+2026-06-15 10:10:10,427 | INFO | Barra | close=97624.91 | HMM=3 | run=-1x29 | spread=44pts | ATR=5.6507
+2026-06-15 10:10:10,427 | INFO | Posicion abierta | ticket=399500464 | bars=-34 | PnL=0.26
+2026-06-15 10:15:10,454 | INFO | Barra | close=97621.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=5.6507
+2026-06-15 10:15:10,454 | INFO | Posicion abierta | ticket=399500464 | bars=-33 | PnL=0.56
+2026-06-15 10:20:10,482 | INFO | Barra | close=97618.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=5.6507
+2026-06-15 10:20:10,482 | INFO | Posicion abierta | ticket=399500464 | bars=-32 | PnL=0.86
+2026-06-15 10:25:10,511 | INFO | Barra | close=97615.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=5.6507
+2026-06-15 10:25:10,512 | INFO | Posicion abierta | ticket=399500464 | bars=-31 | PnL=1.16
+2026-06-15 10:30:10,539 | INFO | Barra | close=97612.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=4.5529
+2026-06-15 10:30:10,539 | INFO | Posicion abierta | ticket=399500464 | bars=-30 | PnL=1.46
+2026-06-15 10:35:10,566 | INFO | Barra | close=97609.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=4.5529
+2026-06-15 10:35:10,566 | INFO | SENAL SHORT | ATR=4.5529 | SL_dist=4.5529 | TP_dist=13.6586 | SL=97614.46 | TP=97596.25
+2026-06-15 10:35:10,743 | INFO | [OPEN] SHORT | precio=97609.91 | SL=97614.46 | TP=97596.25 | ticket=399527888
+2026-06-15 10:40:10,770 | INFO | Barra | close=97606.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=2.7821
+2026-06-15 10:40:10,770 | INFO | Posicion abierta | ticket=399527888 | bars=-34 | PnL=0.26
+2026-06-15 10:45:10,799 | INFO | Barra | close=97603.91 | HMM=3 | run=-1x30 | spread=44pts | ATR=2.7821
+2026-06-15 10:45:10,799 | INFO | Posicion abierta | ticket=399527888 | bars=-33 | PnL=0.56
+2026-06-15 10:50:10,828 | INFO | Barra | close=97621.14 | HMM=3 | run=1x2 | spread=44pts | ATR=3.8450
+2026-06-15 10:50:10,829 | INFO | SENAL LONG | ATR=3.8450 | SL_dist=3.8450 | TP_dist=11.5350 | SL=97617.74 | TP=97633.12
+2026-06-15 10:50:11,005 | INFO | [OPEN] LONG | precio=97621.58 | SL=97617.74 | TP=97633.12 | ticket=399541637
+2026-06-15 10:55:11,035 | INFO | Barra | close=97624.14 | HMM=3 | run=1x3 | spread=44pts | ATR=3.8450
+2026-06-15 10:55:11,035 | INFO | Posicion abierta | ticket=399541637 | bars=-34 | PnL=0.26
+2026-06-15 11:00:11,064 | INFO | Barra | close=97627.14 | HMM=3 | run=1x4 | spread=44pts | ATR=3.8450
+2026-06-15 11:00:11,064 | INFO | Posicion abierta | ticket=399541637 | bars=-33 | PnL=0.56
+2026-06-15 11:05:11,093 | INFO | Barra | close=97630.14 | HMM=3 | run=1x5 | spread=44pts | ATR=3.8450
+2026-06-15 11:05:11,093 | INFO | Posicion abierta | ticket=399541637 | bars=-32 | PnL=0.86
+2026-06-15 11:10:11,120 | INFO | Barra | close=97633.14 | HMM=3 | run=1x6 | spread=44pts | ATR=3.8450
+2026-06-15 11:10:11,121 | INFO | SENAL LONG | ATR=3.8450 | SL_dist=3.8450 | TP_dist=11.5350 | SL=97629.74 | TP=97645.12
+2026-06-15 11:10:11,297 | INFO | [OPEN] LONG | precio=97633.58 | SL=97629.74 | TP=97645.12 | ticket=399558687
+2026-06-15 11:15:11,326 | INFO | Barra | close=97636.14 | HMM=3 | run=1x7 | spread=44pts | ATR=3.8450
+2026-06-15 11:15:11,326 | INFO | Posicion abierta | ticket=399558687 | bars=-34 | PnL=0.26
+2026-06-15 11:20:11,352 | INFO | Barra | close=97639.14 | HMM=3 | run=1x8 | spread=44pts | ATR=3.8450
+2026-06-15 11:20:11,352 | INFO | Posicion abierta | ticket=399558687 | bars=-33 | PnL=0.56
+2026-06-15 11:25:11,382 | INFO | Barra | close=97642.14 | HMM=3 | run=1x9 | spread=44pts | ATR=3.8450
+2026-06-15 11:25:11,382 | INFO | Posicion abierta | ticket=399558687 | bars=-32 | PnL=0.86
+2026-06-15 11:30:11,410 | INFO | Barra | close=97645.14 | HMM=3 | run=1x10 | spread=44pts | ATR=3.8450
+2026-06-15 11:30:11,411 | INFO | SENAL LONG | ATR=3.8450 | SL_dist=3.8450 | TP_dist=11.5350 | SL=97641.74 | TP=97657.12
+2026-06-15 11:30:11,587 | INFO | [OPEN] LONG | precio=97645.58 | SL=97641.74 | TP=97657.12 | ticket=399575237
+2026-06-15 11:35:11,615 | INFO | Barra | close=97648.15 | HMM=3 | run=1x11 | spread=44pts | ATR=3.8457
+2026-06-15 11:35:11,615 | INFO | Posicion abierta | ticket=399575237 | bars=-34 | PnL=0.26
+2026-06-15 11:40:11,643 | INFO | Barra | close=97651.15 | HMM=3 | run=1x12 | spread=44pts | ATR=3.8457
+2026-06-15 11:40:11,643 | INFO | Posicion abierta | ticket=399575237 | bars=-33 | PnL=0.56
+2026-06-15 11:45:11,671 | INFO | Barra | close=97654.15 | HMM=3 | run=1x13 | spread=44pts | ATR=3.8457
+2026-06-15 11:45:11,671 | INFO | Posicion abierta | ticket=399575237 | bars=-32 | PnL=0.86
+2026-06-15 11:50:11,699 | INFO | Barra | close=97657.15 | HMM=3 | run=1x14 | spread=44pts | ATR=3.8457
+2026-06-15 11:50:11,699 | INFO | SENAL LONG | ATR=3.8457 | SL_dist=3.8457 | TP_dist=11.5371 | SL=97653.74 | TP=97669.13
+2026-06-15 11:50:11,876 | INFO | [OPEN] LONG | precio=97657.59 | SL=97653.74 | TP=97669.13 | ticket=399594530
+2026-06-15 11:55:09,682 | INFO | Barra | close=97660.15 | HMM=3 | run=1x15 | spread=44pts | ATR=2.7829
+2026-06-15 11:55:09,683 | INFO | Posicion abierta | ticket=399594530 | bars=-34 | PnL=0.26
+2026-06-15 12:00:09,710 | INFO | Barra | close=97663.15 | HMM=3 | run=1x16 | spread=44pts | ATR=2.7829
+2026-06-15 12:00:09,710 | INFO | Posicion abierta | ticket=399594530 | bars=-33 | PnL=0.56
+2026-06-15 12:05:09,738 | INFO | Barra | close=97653.02 | HMM=3 | run=-1x2 | spread=44pts | ATR=3.4721
+2026-06-15 12:05:09,738 | INFO | SENAL SHORT | ATR=3.4721 | SL_dist=3.4721 | TP_dist=10.4164 | SL=97656.49 | TP=97642.60
+2026-06-15 12:05:09,914 | INFO | [OPEN] SHORT | precio=97653.02 | SL=97656.49 | TP=97642.60 | ticket=399607358
+2026-06-15 12:10:09,946 | INFO | Barra | close=97650.02 | HMM=3 | run=-1x3 | spread=44pts | ATR=3.4721
+2026-06-15 12:10:09,946 | INFO | Posicion abierta | ticket=399607358 | bars=-34 | PnL=0.26
+2026-06-15 12:15:09,972 | INFO | Barra | close=97650.43 | HMM=3 | run=-1x1 | spread=44pts | ATR=4.1000
+2026-06-15 12:15:09,972 | INFO | SENAL SHORT | ATR=4.1000 | SL_dist=4.1000 | TP_dist=12.3000 | SL=97654.53 | TP=97638.13
+2026-06-15 12:15:10,148 | INFO | [OPEN] SHORT | precio=97650.43 | SL=97654.53 | TP=97638.13 | ticket=399617353
+2026-06-15 12:20:10,179 | INFO | Barra | close=97647.43 | HMM=3 | run=-1x2 | spread=44pts | ATR=4.1000
+2026-06-15 12:20:10,179 | INFO | Posicion abierta | ticket=399617353 | bars=-34 | PnL=0.26
+2026-06-15 12:25:10,205 | INFO | Barra | close=97644.43 | HMM=3 | run=-1x3 | spread=44pts | ATR=4.1000
+2026-06-15 12:25:10,205 | INFO | Posicion abierta | ticket=399617353 | bars=-33 | PnL=0.56
+2026-06-15 12:30:10,232 | INFO | Barra | close=97641.43 | HMM=3 | run=-1x4 | spread=44pts | ATR=4.1000
+2026-06-15 12:30:10,232 | INFO | Posicion abierta | ticket=399617353 | bars=-32 | PnL=0.86
+2026-06-15 12:35:10,261 | INFO | Barra | close=97638.43 | HMM=3 | run=-1x5 | spread=44pts | ATR=4.1000
+2026-06-15 12:35:10,261 | INFO | Posicion abierta | ticket=399617353 | bars=-31 | PnL=1.16
+2026-06-15 12:40:10,289 | INFO | Barra | close=97635.43 | HMM=3 | run=-1x6 | spread=44pts | ATR=4.1000
+2026-06-15 12:40:10,290 | INFO | SENAL SHORT | ATR=4.1000 | SL_dist=4.1000 | TP_dist=12.3000 | SL=97639.53 | TP=97623.13
+2026-06-15 12:40:10,465 | INFO | [OPEN] SHORT | precio=97635.43 | SL=97639.53 | TP=97623.13 | ticket=399638005
+2026-06-15 12:45:00,493 | INFO | Barra | close=97632.52 | HMM=3 | run=-1x7 | spread=44pts | ATR=4.0936
+2026-06-15 12:45:00,494 | INFO | Posicion abierta | ticket=399638005 | bars=-35 | PnL=0.25
+2026-06-15 12:50:00,519 | INFO | Barra | close=97629.52 | HMM=3 | run=-1x8 | spread=44pts | ATR=4.0936
+2026-06-15 12:50:00,520 | INFO | Posicion abierta | ticket=399638005 | bars=-34 | PnL=0.55
+2026-06-15 12:55:00,546 | INFO | Barra | close=97626.52 | HMM=3 | run=-1x9 | spread=44pts | ATR=4.0936
+2026-06-15 12:55:00,546 | INFO | Posicion abierta | ticket=399638005 | bars=-33 | PnL=0.85
+2026-06-15 13:00:00,574 | INFO | Barra | close=97623.52 | HMM=3 | run=-1x10 | spread=44pts | ATR=4.0936
+2026-06-15 13:00:00,574 | INFO | Posicion abierta | ticket=399638005 | bars=-32 | PnL=1.15
+2026-06-15 13:05:00,601 | INFO | Barra | close=97639.92 | HMM=3 | run=1x2 | spread=44pts | ATR=5.1257
+2026-06-15 13:05:00,601 | INFO | SENAL LONG | ATR=5.1257 | SL_dist=5.1257 | TP_dist=15.3771 | SL=97635.23 | TP=97655.74
+2026-06-15 13:05:00,778 | INFO | [OPEN] LONG | precio=97640.36 | SL=97635.23 | TP=97655.74 | ticket=399658930
+2026-06-15 13:10:00,807 | INFO | Barra | close=97642.92 | HMM=3 | run=1x3 | spread=44pts | ATR=4.4364
+2026-06-15 13:10:00,807 | INFO | Posicion abierta | ticket=399658930 | bars=-34 | PnL=0.26
+2026-06-15 13:15:00,834 | INFO | Barra | close=97645.92 | HMM=3 | run=1x4 | spread=44pts | ATR=4.4364
+2026-06-15 13:15:00,834 | INFO | Posicion abierta | ticket=399658930 | bars=-33 | PnL=0.56
+2026-06-15 13:20:00,860 | INFO | Barra | close=97648.92 | HMM=3 | run=1x5 | spread=44pts | ATR=3.8086
+2026-06-15 13:20:00,860 | INFO | Posicion abierta | ticket=399658930 | bars=-32 | PnL=0.86
+2026-06-15 13:25:00,888 | INFO | Barra | close=97651.92 | HMM=3 | run=1x6 | spread=44pts | ATR=3.8086
+2026-06-15 13:25:00,888 | INFO | Posicion abierta | ticket=399658930 | bars=-31 | PnL=1.16
+2026-06-15 13:30:00,915 | INFO | Barra | close=97654.92 | HMM=3 | run=1x7 | spread=44pts | ATR=3.8086
+2026-06-15 13:30:00,916 | INFO | Posicion abierta | ticket=399658930 | bars=-30 | PnL=1.46
+2026-06-15 13:35:00,943 | INFO | Barra | close=97657.92 | HMM=3 | run=1x8 | spread=44pts | ATR=3.8086
+2026-06-15 13:35:00,943 | INFO | SENAL LONG | ATR=3.8086 | SL_dist=3.8086 | TP_dist=11.4257 | SL=97654.55 | TP=97669.79
+2026-06-15 13:35:01,119 | INFO | [OPEN] LONG | precio=97658.36 | SL=97654.55 | TP=97669.79 | ticket=399684295
+2026-06-15 13:40:01,148 | INFO | Barra | close=97660.92 | HMM=3 | run=1x9 | spread=44pts | ATR=3.8086
+2026-06-15 13:40:01,148 | INFO | Posicion abierta | ticket=399684295 | bars=-34 | PnL=0.26
+2026-06-15 13:45:01,176 | INFO | Barra | close=97663.92 | HMM=3 | run=1x10 | spread=44pts | ATR=3.8086
+2026-06-15 13:45:01,176 | INFO | Posicion abierta | ticket=399684295 | bars=-33 | PnL=0.56
+2026-06-15 13:50:01,203 | INFO | Barra | close=97640.65 | HMM=3 | run=-1x2 | spread=44pts | ATR=5.3150
+2026-06-15 13:50:01,203 | INFO | SENAL SHORT | ATR=5.3150 | SL_dist=5.3150 | TP_dist=15.9450 | SL=97645.96 | TP=97624.70
+2026-06-15 13:50:01,379 | INFO | [OPEN] SHORT | precio=97640.65 | SL=97645.96 | TP=97624.70 | ticket=399694664
+2026-06-15 13:55:01,408 | INFO | Barra | close=97637.65 | HMM=3 | run=-1x3 | spread=44pts | ATR=5.3150
+2026-06-15 13:55:01,408 | INFO | Posicion abierta | ticket=399694664 | bars=-34 | PnL=0.26
+2026-06-15 14:00:01,437 | INFO | Barra | close=97634.65 | HMM=3 | run=-1x4 | spread=44pts | ATR=5.3150
+2026-06-15 14:00:01,437 | INFO | Posicion abierta | ticket=399694664 | bars=-33 | PnL=0.56
+2026-06-15 14:05:01,466 | INFO | Barra | close=97631.65 | HMM=3 | run=-1x5 | spread=44pts | ATR=5.3150
+2026-06-15 14:05:01,466 | INFO | Posicion abierta | ticket=399694664 | bars=-32 | PnL=0.86
+2026-06-15 14:10:01,489 | INFO | Barra | close=97628.65 | HMM=3 | run=-1x6 | spread=44pts | ATR=4.2829
+2026-06-15 14:10:01,489 | INFO | Posicion abierta | ticket=399694664 | bars=-31 | PnL=1.16
+2026-06-15 14:15:01,506 | INFO | Barra | close=97625.64 | HMM=3 | run=-1x7 | spread=44pts | ATR=4.2836
+2026-06-15 14:15:01,507 | INFO | Posicion abierta | ticket=399694664 | bars=-30 | PnL=1.46
+2026-06-15 14:20:01,524 | INFO | Barra | close=97622.64 | HMM=3 | run=-1x8 | spread=44pts | ATR=4.2836
+2026-06-15 14:20:01,524 | INFO | SENAL SHORT | ATR=4.2836 | SL_dist=4.2836 | TP_dist=12.8507 | SL=97626.92 | TP=97609.79
+2026-06-15 14:20:01,700 | INFO | [OPEN] SHORT | precio=97622.64 | SL=97626.92 | TP=97609.79 | ticket=399715886
+2026-06-15 14:25:01,728 | INFO | Barra | close=97619.64 | HMM=3 | run=-1x9 | spread=44pts | ATR=4.2836
+2026-06-15 14:25:01,729 | INFO | Posicion abierta | ticket=399715886 | bars=-34 | PnL=0.26
+2026-06-15 14:30:01,757 | INFO | Barra | close=97616.64 | HMM=3 | run=-1x10 | spread=44pts | ATR=4.2836
+2026-06-15 14:30:01,757 | INFO | Posicion abierta | ticket=399715886 | bars=-33 | PnL=0.56
+2026-06-15 14:35:01,785 | INFO | Barra | close=97613.64 | HMM=3 | run=-1x11 | spread=44pts | ATR=4.2836
+2026-06-15 14:35:01,786 | INFO | Posicion abierta | ticket=399715886 | bars=-32 | PnL=0.86
+2026-06-15 14:40:01,815 | INFO | Barra | close=97610.64 | HMM=3 | run=-1x12 | spread=44pts | ATR=4.2836
+2026-06-15 14:40:01,815 | INFO | Posicion abierta | ticket=399715886 | bars=-31 | PnL=1.16
+2026-06-15 14:45:01,843 | INFO | Barra | close=97607.64 | HMM=3 | run=-1x13 | spread=44pts | ATR=4.2836
+2026-06-15 14:45:01,843 | INFO | SENAL SHORT | ATR=4.2836 | SL_dist=4.2836 | TP_dist=12.8507 | SL=97611.92 | TP=97594.79
+2026-06-15 14:45:02,020 | INFO | [OPEN] SHORT | precio=97607.64 | SL=97611.92 | TP=97594.79 | ticket=399734549
+2026-06-15 14:50:02,048 | INFO | Barra | close=97604.64 | HMM=3 | run=-1x14 | spread=44pts | ATR=4.2836
+2026-06-15 14:50:02,048 | INFO | Posicion abierta | ticket=399734549 | bars=-34 | PnL=0.26
+2026-06-15 14:55:02,077 | INFO | Barra | close=97601.64 | HMM=3 | run=-1x15 | spread=44pts | ATR=2.7771
+2026-06-15 14:55:02,078 | INFO | Posicion abierta | ticket=399734549 | bars=-33 | PnL=0.56
+2026-06-15 15:00:02,107 | INFO | Barra | close=97598.64 | HMM=3 | run=-1x16 | spread=44pts | ATR=2.7771
+2026-06-15 15:00:02,107 | INFO | Posicion abierta | ticket=399734549 | bars=-32 | PnL=0.86
+2026-06-15 15:05:02,133 | INFO | Barra | close=97595.64 | HMM=3 | run=-1x17 | spread=44pts | ATR=2.7771
+2026-06-15 15:05:02,133 | INFO | Posicion abierta | ticket=399734549 | bars=-31 | PnL=1.16
+2026-06-15 15:10:02,161 | INFO | Barra | close=97592.64 | HMM=3 | run=-1x18 | spread=44pts | ATR=2.7771
+2026-06-15 15:10:02,162 | INFO | SENAL SHORT | ATR=2.7771 | SL_dist=2.7771 | TP_dist=8.3314 | SL=97595.42 | TP=97584.31
+2026-06-15 15:10:02,338 | INFO | [OPEN] SHORT | precio=97592.64 | SL=97595.42 | TP=97584.31 | ticket=399756959
+2026-06-15 15:15:02,368 | INFO | Barra | close=97606.41 | HMM=3 | run=1x2 | spread=44pts | ATR=3.5686
+2026-06-15 15:15:02,369 | INFO | SENAL LONG | ATR=3.5686 | SL_dist=3.5686 | TP_dist=10.7057 | SL=97603.28 | TP=97617.56
+2026-06-15 15:15:02,544 | INFO | [OPEN] LONG | precio=97606.85 | SL=97603.28 | TP=97617.56 | ticket=399760981
+2026-06-15 15:20:02,574 | INFO | Barra | close=97589.39 | HMM=3 | run=-1x2 | spread=44pts | ATR=4.6050
+2026-06-15 15:20:02,574 | INFO | SENAL SHORT | ATR=4.6050 | SL_dist=4.6050 | TP_dist=13.8150 | SL=97593.99 | TP=97575.58
+2026-06-15 15:20:02,750 | INFO | [OPEN] SHORT | precio=97589.39 | SL=97593.99 | TP=97575.58 | ticket=399766539
+2026-06-15 15:25:02,778 | INFO | Barra | close=97586.38 | HMM=3 | run=-1x3 | spread=44pts | ATR=4.6057
+2026-06-15 15:25:02,778 | INFO | Posicion abierta | ticket=399766539 | bars=-34 | PnL=0.26
+2026-06-15 15:30:02,806 | INFO | Barra | close=97608.51 | HMM=3 | run=1x2 | spread=44pts | ATR=5.9764
+2026-06-15 15:30:02,806 | INFO | SENAL LONG | ATR=5.9764 | SL_dist=5.9764 | TP_dist=17.9293 | SL=97602.97 | TP=97626.88
+2026-06-15 15:30:02,982 | INFO | [OPEN] LONG | precio=97608.95 | SL=97602.97 | TP=97626.88 | ticket=399776471
+2026-06-15 15:35:03,010 | INFO | Barra | close=97611.51 | HMM=3 | run=1x3 | spread=44pts | ATR=5.9764
+2026-06-15 15:35:03,010 | INFO | Posicion abierta | ticket=399776471 | bars=-34 | PnL=0.26
+2026-06-15 15:40:03,039 | INFO | Barra | close=97599.99 | HMM=3 | run=-1x2 | spread=44pts | ATR=6.7157
+2026-06-15 15:40:03,039 | INFO | SENAL SHORT | ATR=6.7157 | SL_dist=6.7157 | TP_dist=20.1471 | SL=97606.71 | TP=97579.84
+2026-06-15 15:40:03,216 | INFO | [OPEN] SHORT | precio=97599.99 | SL=97606.71 | TP=97579.84 | ticket=399785197
+2026-06-15 15:45:03,246 | INFO | Barra | close=97596.99 | HMM=3 | run=-1x3 | spread=44pts | ATR=6.7157
+2026-06-15 15:45:03,247 | INFO | Posicion abierta | ticket=399785197 | bars=-34 | PnL=0.26
+2026-06-15 15:50:03,274 | INFO | Barra | close=97593.99 | HMM=3 | run=-1x4 | spread=44pts | ATR=6.7157
+2026-06-15 15:50:03,274 | INFO | Posicion abierta | ticket=399785197 | bars=-33 | PnL=0.56
+2026-06-15 15:55:03,300 | INFO | Barra | close=97590.99 | HMM=3 | run=-1x5 | spread=44pts | ATR=6.7157
+2026-06-15 15:55:03,300 | INFO | Posicion abierta | ticket=399785197 | bars=-32 | PnL=0.86
+2026-06-15 16:00:03,329 | INFO | Barra | close=97587.99 | HMM=3 | run=-1x6 | spread=44pts | ATR=6.7157
+2026-06-15 16:00:03,329 | INFO | Posicion abierta | ticket=399785197 | bars=-31 | PnL=1.16
+2026-06-15 16:05:03,356 | INFO | Barra | close=97584.99 | HMM=3 | run=-1x7 | spread=44pts | ATR=6.7157
+2026-06-15 16:05:03,356 | INFO | Posicion abierta | ticket=399785197 | bars=-30 | PnL=1.46
+2026-06-15 16:10:03,382 | INFO | Barra | close=97601.36 | HMM=3 | run=1x2 | spread=44pts | ATR=7.8186
+2026-06-15 16:10:03,382 | INFO | Posicion abierta | ticket=399785197 | bars=-29 | PnL=-0.18
+2026-06-15 16:15:03,408 | INFO | Barra | close=97604.36 | HMM=3 | run=1x3 | spread=44pts | ATR=7.8186
+2026-06-15 16:15:03,409 | INFO | Posicion abierta | ticket=399785197 | bars=-28 | PnL=-0.48
+2026-06-15 16:20:03,436 | INFO | Barra | close=97607.36 | HMM=3 | run=1x4 | spread=44pts | ATR=7.0271
+2026-06-15 16:20:03,436 | INFO | SENAL LONG | ATR=7.0271 | SL_dist=7.0271 | TP_dist=21.0814 | SL=97600.77 | TP=97628.88
+2026-06-15 16:20:03,612 | INFO | [OPEN] LONG | precio=97607.80 | SL=97600.77 | TP=97628.88 | ticket=399815192
+2026-06-15 16:25:03,640 | INFO | Barra | close=97610.36 | HMM=3 | run=1x5 | spread=44pts | ATR=5.9907
+2026-06-15 16:25:03,640 | INFO | Posicion abierta | ticket=399815192 | bars=-34 | PnL=0.26
+2026-06-15 16:30:03,667 | INFO | Barra | close=97613.36 | HMM=3 | run=1x6 | spread=44pts | ATR=5.9907
+2026-06-15 16:30:03,668 | INFO | Posicion abierta | ticket=399815192 | bars=-33 | PnL=0.56
+2026-06-15 16:35:03,695 | INFO | Barra | close=97616.36 | HMM=3 | run=1x7 | spread=44pts | ATR=4.6200
+2026-06-15 16:35:03,696 | INFO | Posicion abierta | ticket=399815192 | bars=-32 | PnL=0.86
+2026-06-15 16:40:03,722 | INFO | Barra | close=97619.36 | HMM=3 | run=1x8 | spread=44pts | ATR=4.6200
+2026-06-15 16:40:03,723 | INFO | Posicion abierta | ticket=399815192 | bars=-31 | PnL=1.16
+2026-06-15 16:45:03,750 | INFO | Barra | close=97622.36 | HMM=3 | run=1x9 | spread=44pts | ATR=3.8807
+2026-06-15 16:45:03,750 | INFO | Posicion abierta | ticket=399815192 | bars=-30 | PnL=1.46
+2026-06-15 16:50:03,772 | INFO | Barra | close=97604.20 | HMM=3 | run=-1x2 | spread=44pts | ATR=5.1107
+2026-06-15 16:50:03,772 | INFO | Posicion abierta | ticket=399815192 | bars=-29 | PnL=-0.36
+2026-06-15 16:55:03,789 | INFO | Barra | close=97601.19 | HMM=3 | run=-1x3 | spread=44pts | ATR=5.1114
+2026-06-15 16:55:03,789 | INFO | Posicion abierta | ticket=399815192 | bars=-28 | PnL=-0.66
+2026-06-15 17:00:03,806 | INFO | Barra | close=97598.19 | HMM=3 | run=-1x4 | spread=44pts | ATR=5.1114
+2026-06-15 17:00:03,806 | INFO | SENAL SHORT | ATR=5.1114 | SL_dist=5.1114 | TP_dist=15.3343 | SL=97603.30 | TP=97582.86
+2026-06-15 17:00:03,983 | INFO | [OPEN] SHORT | precio=97598.19 | SL=97603.30 | TP=97582.86 | ticket=399842598
+2026-06-15 17:05:04,012 | INFO | Barra | close=97595.19 | HMM=3 | run=-1x5 | spread=44pts | ATR=5.1114
+2026-06-15 17:05:04,012 | INFO | Posicion abierta | ticket=399842598 | bars=-34 | PnL=0.26
+2026-06-15 17:10:04,038 | INFO | Barra | close=97607.17 | HMM=3 | run=1x2 | spread=44pts | ATR=5.8736
+2026-06-15 17:10:04,039 | INFO | SENAL LONG | ATR=5.8736 | SL_dist=5.8736 | TP_dist=17.6207 | SL=97601.74 | TP=97625.23
+2026-06-15 17:10:04,214 | INFO | [OPEN] LONG | precio=97607.61 | SL=97601.74 | TP=97625.23 | ticket=399848090
+2026-06-15 17:15:04,242 | INFO | Barra | close=97610.17 | HMM=3 | run=1x3 | spread=44pts | ATR=4.7707
+2026-06-15 17:15:04,242 | INFO | Posicion abierta | ticket=399848090 | bars=-34 | PnL=0.26
+2026-06-15 17:20:04,270 | INFO | Barra | close=97613.17 | HMM=3 | run=1x4 | spread=44pts | ATR=4.7707
+2026-06-15 17:20:04,271 | INFO | Posicion abierta | ticket=399848090 | bars=-33 | PnL=0.56
+2026-06-15 17:25:04,297 | INFO | Barra | close=97616.17 | HMM=3 | run=1x5 | spread=44pts | ATR=4.7707
+2026-06-15 17:25:04,298 | INFO | Posicion abierta | ticket=399848090 | bars=-32 | PnL=0.86
+2026-06-15 17:30:04,325 | INFO | Barra | close=97619.17 | HMM=3 | run=1x6 | spread=44pts | ATR=4.7707
+2026-06-15 17:30:04,325 | INFO | Posicion abierta | ticket=399848090 | bars=-31 | PnL=1.16
+2026-06-15 17:35:04,355 | INFO | Barra | close=97622.17 | HMM=3 | run=1x7 | spread=44pts | ATR=4.7707
+2026-06-15 17:35:04,355 | INFO | Posicion abierta | ticket=399848090 | bars=-30 | PnL=1.46
+2026-06-15 17:40:04,383 | INFO | Barra | close=97625.17 | HMM=3 | run=1x8 | spread=44pts | ATR=4.7707
+2026-06-15 17:40:04,384 | INFO | Posicion abierta | ticket=399848090 | bars=-29 | PnL=1.76
+2026-06-15 17:45:04,411 | INFO | Barra | close=97628.17 | HMM=3 | run=1x9 | spread=44pts | ATR=4.7707
+2026-06-15 17:45:04,412 | INFO | SENAL LONG | ATR=4.7707 | SL_dist=4.7707 | TP_dist=14.3121 | SL=97623.84 | TP=97642.92
+2026-06-15 17:45:04,588 | INFO | [OPEN] LONG | precio=97628.61 | SL=97623.84 | TP=97642.92 | ticket=399870531
+2026-06-15 17:50:04,616 | INFO | Barra | close=97631.17 | HMM=3 | run=1x10 | spread=44pts | ATR=4.7707
+2026-06-15 17:50:04,617 | INFO | Posicion abierta | ticket=399870531 | bars=-34 | PnL=0.26
+2026-06-15 17:55:04,644 | INFO | Barra | close=97634.17 | HMM=3 | run=1x11 | spread=44pts | ATR=3.5407
+2026-06-15 17:55:04,645 | INFO | Posicion abierta | ticket=399870531 | bars=-33 | PnL=0.56
+2026-06-15 18:00:04,673 | INFO | Barra | close=97637.17 | HMM=3 | run=1x12 | spread=44pts | ATR=3.5407
+2026-06-15 18:00:04,673 | INFO | Posicion abierta | ticket=399870531 | bars=-32 | PnL=0.86
+2026-06-15 18:05:04,702 | INFO | Barra | close=97640.17 | HMM=3 | run=1x13 | spread=44pts | ATR=3.5407
+2026-06-15 18:05:04,702 | INFO | Posicion abierta | ticket=399870531 | bars=-31 | PnL=1.16
+2026-06-15 18:10:04,729 | INFO | Barra | close=97643.17 | HMM=3 | run=1x14 | spread=44pts | ATR=3.5407
+2026-06-15 18:10:04,730 | INFO | SENAL LONG | ATR=3.5407 | SL_dist=3.5407 | TP_dist=10.6221 | SL=97640.07 | TP=97654.23
+2026-06-15 18:10:04,906 | INFO | [OPEN] LONG | precio=97643.61 | SL=97640.07 | TP=97654.23 | ticket=399882617
+2026-06-15 18:15:04,926 | INFO | Barra | close=97646.18 | HMM=3 | run=1x15 | spread=44pts | ATR=2.7793
+2026-06-15 18:15:04,926 | INFO | Posicion abierta | ticket=399882617 | bars=-34 | PnL=0.26
+2026-06-15 18:20:04,945 | INFO | Barra | close=97649.18 | HMM=3 | run=1x16 | spread=44pts | ATR=2.7793
+2026-06-15 18:20:04,945 | INFO | Posicion abierta | ticket=399882617 | bars=-33 | PnL=0.56
+2026-06-15 18:25:04,965 | INFO | Barra | close=97652.18 | HMM=1 | run=1x17 | spread=44pts | ATR=2.7793
+2026-06-15 18:25:04,965 | INFO | Posicion abierta | ticket=399882617 | bars=-32 | PnL=0.86
+2026-06-15 18:30:04,986 | INFO | Barra | close=97633.87 | HMM=3 | run=-1x2 | spread=44pts | ATR=4.0129
+2026-06-15 18:30:04,987 | INFO | SENAL SHORT | ATR=4.0129 | SL_dist=4.0129 | TP_dist=12.0386 | SL=97637.88 | TP=97621.83
+2026-06-15 18:30:05,163 | INFO | [OPEN] SHORT | precio=97633.87 | SL=97637.88 | TP=97621.83 | ticket=399890656
+2026-06-15 18:35:05,191 | INFO | Barra | close=97630.87 | HMM=3 | run=-1x3 | spread=44pts | ATR=4.0129
+2026-06-15 18:35:05,192 | INFO | Posicion abierta | ticket=399890656 | bars=-34 | PnL=0.26
+2026-06-15 18:40:05,218 | INFO | Barra | close=97627.87 | HMM=3 | run=-1x4 | spread=44pts | ATR=4.0129
+2026-06-15 18:40:05,218 | INFO | Posicion abierta | ticket=399890656 | bars=-33 | PnL=0.56
+2026-06-15 18:45:05,248 | INFO | Barra | close=97624.87 | HMM=3 | run=-1x5 | spread=44pts | ATR=4.0129
+2026-06-15 18:45:05,249 | INFO | Posicion abierta | ticket=399890656 | bars=-32 | PnL=0.86
+2026-06-15 18:50:05,279 | INFO | Barra | close=97649.46 | HMM=3 | run=1x2 | spread=44pts | ATR=5.5814
+2026-06-15 18:50:05,279 | INFO | SENAL LONG | ATR=5.5814 | SL_dist=5.5814 | TP_dist=16.7443 | SL=97644.32 | TP=97666.64
+2026-06-15 18:50:05,456 | INFO | [OPEN] LONG | precio=97649.90 | SL=97644.32 | TP=97666.64 | ticket=399899944
+2026-06-15 18:55:05,486 | INFO | Barra | close=97633.96 | HMM=3 | run=-1x2 | spread=44pts | ATR=6.5436
+2026-06-15 18:55:05,487 | INFO | SENAL SHORT | ATR=6.5436 | SL_dist=6.5436 | TP_dist=19.6307 | SL=97640.50 | TP=97614.33
+2026-06-15 18:55:05,663 | INFO | [OPEN] SHORT | precio=97633.96 | SL=97640.50 | TP=97614.33 | ticket=399901850
+2026-06-15 19:00:05,692 | INFO | Barra | close=97630.96 | HMM=3 | run=-1x3 | spread=44pts | ATR=6.5436
+2026-06-15 19:00:05,692 | INFO | Posicion abierta | ticket=399901850 | bars=-34 | PnL=0.26
+2026-06-15 19:05:05,720 | INFO | Barra | close=97663.49 | HMM=3 | run=1x2 | spread=44pts | ATR=8.7493
+2026-06-15 19:05:05,720 | INFO | SENAL LONG | ATR=8.7493 | SL_dist=8.7493 | TP_dist=26.2479 | SL=97655.18 | TP=97690.18
+2026-06-15 19:05:05,896 | INFO | [OPEN] LONG | precio=97663.93 | SL=97655.18 | TP=97690.18 | ticket=399908001
+2026-06-15 19:10:05,927 | INFO | Barra | close=97666.49 | HMM=3 | run=1x3 | spread=44pts | ATR=8.7493
+2026-06-15 19:10:05,927 | INFO | Posicion abierta | ticket=399908001 | bars=-34 | PnL=0.26
+2026-06-15 19:15:05,954 | INFO | Barra | close=97669.49 | HMM=3 | run=1x4 | spread=44pts | ATR=8.7493
+2026-06-15 19:15:05,954 | INFO | Posicion abierta | ticket=399908001 | bars=-33 | PnL=0.56
+2026-06-15 19:20:05,984 | INFO | Barra | close=97645.07 | HMM=3 | run=-1x2 | spread=44pts | ATR=10.3864
+2026-06-15 19:20:05,984 | INFO | SENAL SHORT | ATR=10.3864 | SL_dist=10.3864 | TP_dist=31.1593 | SL=97655.46 | TP=97613.91
+2026-06-15 19:20:06,160 | INFO | [OPEN] SHORT | precio=97645.07 | SL=97655.46 | TP=97613.91 | ticket=399918278
+2026-06-15 19:25:06,190 | INFO | Barra | close=97642.06 | HMM=3 | run=-1x3 | spread=44pts | ATR=10.3871
+2026-06-15 19:25:06,191 | INFO | Posicion abierta | ticket=399918278 | bars=-34 | PnL=0.26
+2026-06-15 19:30:06,220 | INFO | Barra | close=97639.06 | HMM=3 | run=-1x4 | spread=44pts | ATR=10.3871
+2026-06-15 19:30:06,220 | INFO | Posicion abierta | ticket=399918278 | bars=-33 | PnL=0.56
+2026-06-15 19:35:06,247 | INFO | Barra | close=97636.06 | HMM=3 | run=-1x5 | spread=44pts | ATR=9.1536
+2026-06-15 19:35:06,247 | INFO | Posicion abierta | ticket=399918278 | bars=-32 | PnL=0.86
+2026-06-15 19:40:06,275 | INFO | Barra | close=97633.06 | HMM=3 | run=-1x6 | spread=44pts | ATR=9.1536
+2026-06-15 19:40:06,275 | INFO | Posicion abierta | ticket=399918278 | bars=-31 | PnL=1.16
+2026-06-15 19:45:06,302 | INFO | Barra | close=97650.21 | HMM=3 | run=1x2 | spread=44pts | ATR=10.1643
+2026-06-15 19:45:06,302 | INFO | Posicion abierta | ticket=399918278 | bars=-30 | PnL=-0.56
+2026-06-15 19:50:06,330 | INFO | Barra | close=97653.21 | HMM=3 | run=1x3 | spread=44pts | ATR=10.1643
+2026-06-15 19:50:06,330 | INFO | Posicion abierta | ticket=399918278 | bars=-29 | PnL=-0.86
+2026-06-15 19:55:06,358 | INFO | Barra | close=97656.21 | HMM=3 | run=1x4 | spread=44pts | ATR=8.5957
+2026-06-15 19:55:06,358 | INFO | SENAL LONG | ATR=8.5957 | SL_dist=8.5957 | TP_dist=25.7871 | SL=97648.05 | TP=97682.44
+2026-06-15 19:55:06,534 | INFO | [OPEN] LONG | precio=97656.65 | SL=97648.05 | TP=97682.44 | ticket=399938897
+2026-06-15 20:00:06,561 | INFO | Barra | close=97659.21 | HMM=3 | run=1x5 | spread=44pts | ATR=7.6336
+2026-06-15 20:00:06,562 | INFO | Posicion abierta | ticket=399938897 | bars=-34 | PnL=0.26
+2026-06-15 20:05:06,591 | INFO | Barra | close=97662.21 | HMM=3 | run=1x6 | spread=44pts | ATR=7.6336
+2026-06-15 20:05:06,591 | INFO | Posicion abierta | ticket=399938897 | bars=-33 | PnL=0.56
+2026-06-15 20:10:06,617 | INFO | Barra | close=97665.21 | HMM=3 | run=1x7 | spread=44pts | ATR=5.4279
+2026-06-15 20:10:06,618 | INFO | Posicion abierta | ticket=399938897 | bars=-32 | PnL=0.86
+2026-06-15 20:15:06,646 | INFO | Barra | close=97668.21 | HMM=3 | run=1x8 | spread=44pts | ATR=5.4279
+2026-06-15 20:15:06,646 | INFO | Posicion abierta | ticket=399938897 | bars=-31 | PnL=1.16
+2026-06-15 20:20:06,674 | INFO | Barra | close=97671.21 | HMM=3 | run=1x9 | spread=44pts | ATR=5.4279
+2026-06-15 20:20:06,674 | INFO | Posicion abierta | ticket=399938897 | bars=-30 | PnL=1.46
+2026-06-15 20:25:06,701 | INFO | Barra | close=97674.21 | HMM=3 | run=1x10 | spread=44pts | ATR=3.7907
+2026-06-15 20:25:06,701 | INFO | Posicion abierta | ticket=399938897 | bars=-29 | PnL=1.76
+2026-06-15 20:30:06,731 | INFO | Barra | close=97677.21 | HMM=3 | run=1x11 | spread=44pts | ATR=3.7907
+2026-06-15 20:30:06,732 | INFO | Posicion abierta | ticket=399938897 | bars=-28 | PnL=2.06
+2026-06-15 20:35:06,759 | INFO | Barra | close=97680.21 | HMM=3 | run=1x12 | spread=44pts | ATR=3.7907
+2026-06-15 20:35:06,760 | INFO | Posicion abierta | ticket=399938897 | bars=-27 | PnL=2.36
+2026-06-15 20:40:06,788 | INFO | Barra | close=97683.21 | HMM=3 | run=1x13 | spread=44pts | ATR=3.7907
+2026-06-15 20:40:06,788 | INFO | SENAL LONG | ATR=3.7907 | SL_dist=3.7907 | TP_dist=11.3721 | SL=97679.86 | TP=97695.02
+2026-06-15 20:40:06,964 | INFO | [OPEN] LONG | precio=97683.65 | SL=97679.86 | TP=97695.02 | ticket=399959228
+2026-06-15 20:45:06,987 | INFO | Barra | close=97686.21 | HMM=3 | run=1x14 | spread=44pts | ATR=3.7907
+2026-06-15 20:45:06,987 | INFO | Posicion abierta | ticket=399959228 | bars=-34 | PnL=0.26

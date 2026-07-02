@@ -156,23 +156,26 @@ def get_run(df):
 
 # ── posiciones ────────────────────────────────────────────────────────────────
 def get_position():
-    """Retorna la posición abierta del bot o None"""
+    """Verifica posición activa directamente en MT5"""
     positions = mt5.positions_get(symbol=SYMBOL)
     if not positions:
         return None
-    for p in positions:
-        if p.magic == MAGIC:
-            return p
-    return None
+    bot_positions = [p for p in positions if p.magic == MAGIC]
+    if not bot_positions:
+        return None
+    # si hay más de una (bug anterior), cerrar todas menos la más reciente
+    if len(bot_positions) > 1:
+        log.warning(f"ALERTA: {len(bot_positions)} posiciones abiertas - cerrando exceso")
+        for p in sorted(bot_positions, key=lambda x: x.time)[:-1]:
+            close_trade(p, reason="duplicado")
+        return bot_positions[-1]
+    return bot_positions[0]
+MAX_BARS = 10   # dar más tiempo para alcanzar el TP
 
 def count_bars_open(position):
-    """Cuenta cuántas barras M5 lleva abierta la posición"""
     open_dt = datetime.fromtimestamp(position.time)
-    rates   = mt5.copy_rates_from(SYMBOL, TIMEFRAME, open_dt, MAX_BARS + 10)
-    if rates is None:
-        return 0
-    # descontar la barra de entrada
-    return max(0, len(rates) - 1)
+    elapsed = (datetime.now() - open_dt).total_seconds()
+    return int(elapsed / (5 * 60))
 
 def open_trade(direction, sl_price, tp_price):
     tick  = mt5.symbol_info_tick(SYMBOL)
@@ -242,6 +245,11 @@ def save_trade(row):
 
 # ── lógica principal ──────────────────────────────────────────────────────────
 def on_new_bar(df):
+    # verificación de integridad
+    all_bot_pos = [p for p in (mt5.positions_get(symbol=SYMBOL) or []) if p.magic == MAGIC]
+    log.info(f"Posiciones bot en MT5: {len(all_bot_pos)}")
+    if len(all_bot_pos) > 1:
+        log.warning("Multiples posiciones detectadas - corrigiendo")
     spread = get_spread_pts()
     if spread > SPREAD_WARN_PTS:
         log.warning(f"Spread elevado {spread}pts - skip")

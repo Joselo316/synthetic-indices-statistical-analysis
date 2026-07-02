@@ -1,0 +1,64 @@
+2026-06-24 05:51:49,211 | INFO | =======================================================
+2026-06-24 05:51:49,211 | INFO | BOT SwitchX 1800 M5 HMM v5 - DEMO
+2026-06-24 05:51:49,212 | INFO | MAGIC=202605 | TP=2.0xATR | SL_ini=3000pts
+2026-06-24 05:51:49,212 | INFO | Trailing: start=50pts | dist=30pts | update=5s
+2026-06-24 05:51:49,212 | INFO | Spike filter: 5.0xATR | state_exit=True
+2026-06-24 05:51:49,212 | INFO | =======================================================
+2026-06-24 05:51:49,219 | INFO | Conectado | Cuenta=43041402 | Balance=99955.01 USD
+2026-06-24 05:51:49,219 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-06-24 05:51:49,219 | WARNING | Limpieza: 1 posiciones - cerrando todas
+2026-06-24 05:51:49,388 | INFO |   ticket=409087748 → OK | PnL=-2.02
+2026-06-24 05:51:51,389 | INFO | Entrenando HMM...
+2026-06-24 05:51:52,777 | WARNING | Model is not converging.  Current: 16342.424593053365 is not greater than 16342.435711610555. Delta is -0.011118557189547573
+2026-06-24 05:51:52,779 | INFO | HMM entrenado | 1979 barras
+2026-06-24 05:51:52,779 | INFO | Bot activo - esperando barra M5...
+2026-06-24 05:51:52,781 | INFO | --- Barra | close=97681.87 | pos=0 | spread=44pts
+2026-06-24 05:51:52,784 | INFO | HMM=2 | run=-1x4 | ATR=4.8400 | spike=False
+2026-06-24 05:51:52,785 | INFO | Estado 2 no es HIGH - sin entrada
+2026-06-24 05:51:53,141 | INFO | Bot detenido (Ctrl+C)
+2026-06-24 05:51:53,141 | INFO | Bot finalizado
+2026-06-24 05:52:36,166 | INFO | =======================================================
+2026-06-24 05:52:36,166 | INFO | BOT SwitchX 1800 M5 HMM v5 - DEMO
+2026-06-24 05:52:36,166 | INFO | MAGIC=202605 | TP=2.0xATR | SL_ini=3000pts
+2026-06-24 05:52:36,166 | INFO | Trailing: start=50pts | dist=30pts | update=5s
+2026-06-24 05:52:36,166 | INFO | Spike filter: 5.0xATR | state_exit=True
+2026-06-24 05:52:36,166 | INFO | =======================================================
+2026-06-24 05:52:36,174 | INFO | Conectado | Cuenta=43041402 | Balance=99952.99 USD
+2026-06-24 05:52:36,174 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-06-24 05:52:36,174 | INFO | Limpieza: sin posiciones abiertas
+2026-06-24 05:52:36,175 | INFO | Entrenando HMM...
+2026-06-24 05:52:37,450 | WARNING | Model is not converging.  Current: 16342.61095156298 is not greater than 16342.623035608616. Delta is -0.012084045636584051
+2026-06-24 05:52:37,452 | INFO | HMM entrenado | 1979 barras
+2026-06-24 05:52:37,452 | INFO | Bot activo - esperando barra M5...
+2026-06-24 05:52:37,453 | INFO | --- Barra | close=97681.43 | pos=0 | spread=44pts
+2026-06-24 05:52:37,456 | INFO | HMM=2 | run=-1x4 | ATR=4.8714 | spike=False
+2026-06-24 05:52:37,456 | INFO | Estado 2 no es HIGH - sin entrada
+2026-06-24 05:55:07,468 | INFO | --- Barra | close=97679.93 | pos=0 | spread=44pts
+2026-06-24 05:55:07,472 | INFO | HMM=2 | run=-1x5 | ATR=4.7643 | spike=False
+2026-06-24 05:55:07,472 | INFO | Estado 2 no es HIGH - sin entrada
+2026-06-24 05:57:07,278 | INFO | Bot detenido (Ctrl+C)
+2026-06-24 05:57:07,278 | INFO | Bot finalizado
+2026-06-24 05:57:09,755 | INFO | =======================================================
+2026-06-24 05:57:09,755 | INFO | BOT SwitchX 1800 M5 HMM v5 - DEMO
+2026-06-24 05:57:09,755 | INFO | MAGIC=202605 | TP=2.0xATR | SL_ini=3000pts
+2026-06-24 05:57:09,755 | INFO | Trailing: start=400pts | dist=200pts | update=5s
+2026-06-24 05:57:09,755 | INFO | Spike filter: 5.0xATR | state_exit=True
+2026-06-24 05:57:09,755 | INFO | =======================================================
+2026-06-24 05:57:09,762 | INFO | Conectado | Cuenta=43041402 | Balance=99952.99 USD
+2026-06-24 05:57:09,763 | INFO | Simbolo OK | digits=2 | spread=44pts
+2026-06-24 05:57:09,763 | INFO | Limpieza: sin posiciones abiertas
+2026-06-24 05:57:09,763 | INFO | Entrenando HMM...
+2026-06-24 05:57:11,320 | WARNING | Model is not converging.  Current: 18500.688808557356 is not greater than 18500.688811222793. Delta is -2.6654379325918853e-06
+2026-06-24 05:57:11,321 | INFO | HMM entrenado | 1979 barras
+2026-06-24 05:57:11,321 | INFO | Bot activo - esperando barra M5...
+2026-06-24 05:57:11,323 | INFO | --- Barra | close=97678.69 | pos=0 | spread=44pts
+2026-06-24 05:57:11,325 | INFO | HMM=3 | run=-1x5 | ATR=4.8529 | spike=False
+2026-06-24 05:57:11,326 | INFO | SENAL SHORT | ATR=4.8529 | TP=97668.98 | SL_ini=97708.69
+2026-06-24 05:57:11,495 | INFO | [OPEN] SHORT | precio=97678.69 | TP=97668.98 | SL_ini=97708.69 | ticket=409109050
+2026-06-24 05:57:11,498 | INFO | [TRAIL] Thread iniciado | start=400pts | dist=200pts
+2026-06-24 06:00:11,512 | INFO | --- Barra | close=97694.49 | pos=1 | spread=44pts
+2026-06-24 06:00:11,516 | INFO | HMM=3 | run=1x2 | ATR=5.7307 | spike=False
+2026-06-24 06:00:11,516 | INFO | Pos activa | ticket=409109050 | bars=0/20 | PnL=-1.62
+2026-06-24 06:04:41,615 | INFO | Bot detenido (Ctrl+C)
+2026-06-24 06:04:41,784 | INFO | [CLOSE] razon=bot_stop | PnL=-1.89 | ticket=409109050
+2026-06-24 06:04:41,786 | INFO | Bot finalizado
